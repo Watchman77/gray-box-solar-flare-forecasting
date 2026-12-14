@@ -5,7 +5,6 @@ import json
 import os
 from pathlib import Path
 import shutil
-import sys
 import tempfile
 import time
 import unittest
@@ -14,16 +13,15 @@ from unittest import mock
 REPO = Path(__file__).resolve().parents[1]
 PREP = Path(os.environ.get('AIA72_NEXT_PREPARATION', REPO/'outputs/aia72_continuation_next_checkpoint_20261003')).resolve()
 PRIOR = Path(os.environ.get('AIA72_PREDECESSOR', REPO/'outputs/aia72_continuation_prepared_v3_20261003/completed_slot2_snapshot')).resolve()
-sys.path.insert(0, str(PREP/'bundle'))
+if __package__:
+    from .archive_imports import archived_scripts
+else:
+    from archive_imports import archived_scripts
 
 import pandas as pd
 import torch
 from torch import nn
 from torch.utils.data import Dataset
-import scripts.aia72_continue as continuation
-import scripts.aia72_continue_contract as gates
-import scripts.train_aia72_gpu as training
-from scripts.aia72_replay_contract import check_guards, sha
 
 
 class TinyCases(Dataset):
@@ -58,6 +56,12 @@ def exact(a, b):
 class NextCheckpointTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
+        global continuation, gates, training, check_guards, sha
+        cls.enterClassContext(archived_scripts(PREP / 'bundle'))
+        import scripts.aia72_continue as continuation
+        import scripts.aia72_continue_contract as gates
+        import scripts.train_aia72_gpu as training
+        from scripts.aia72_replay_contract import check_guards, sha
         torch.set_num_threads(1)
         assert Path(gates.__file__).resolve().is_relative_to(PREP/'bundle')
         cls.c = json.loads((PREP/'bundle/configs/aia72_continuation_v1.json').read_text())

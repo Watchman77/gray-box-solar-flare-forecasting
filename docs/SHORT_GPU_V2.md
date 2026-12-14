@@ -7,3 +7,17 @@ Run the notebook with RUN_FITS disabled first. This checks file sizes and runs a
 On the Mac the original fit lists were scanned for MD5 before filtering. To rebuild in a clean workspace with the original data and inference metadata, run python -m scripts.pin_short_images IMAGE_ROOT and python -m scripts.short_aia. For the retained union, 35,049 images matched archived MD5 values. The other 4,454 received local reference digests only. The loader checks bytes and identity while reading. Historical delivery and source quality remain unverified.
 
 The candidate cohort is retrospective. V2 purges known development windows whose outcome end plus 24 hours reaches the end of the assigned block. Unknown labels remain excluded. Future roles are descriptive and retain overlap at the 2026 boundary. Refit SHARP on the identical V2 split before fusion. Do not combine the original exploratory SHARP scores with these fits. Recheck event and region overlap before interpreting performance. GOES provides event labels only.
+
+## Test scope
+
+The full historical suite runs on the archive host with Python 3.11+ and CUDA hidden
+(`CUDA_VISIBLE_DEVICES='' python -m unittest discover -s tests -v`). It requires
+the original 72-hour preparation folders, predecessor snapshots and source mirrors
+under `outputs/`. Each archived test class imports its own copy of the training
+code. A shared import cache previously mixed different time budgets and checkpoint
+contracts during discovery.
+
+The school code archive excludes these private historical fixtures. For the
+short-horizon workstation, run `python -m unittest discover -s tests -p test_archive_imports.py`
+to check import isolation, then run the notebook preflight above on the actual data.
+Neither check verifies GPU training or reproduces the historical 72-hour run.
