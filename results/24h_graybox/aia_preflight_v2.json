@@ -1,0 +1,29 @@
+{
+  "horizon": 24,
+  "delay_hours": 24,
+  "provisional": true,
+  "trained": false,
+  "aligned": 113433,
+  "roles": {
+    "retrospective_cycle25": 41101,
+    "train": 27437,
+    "policy_validation": 13320,
+    "supplementary_2026": 11808,
+    "unknown": 7207,
+    "conformal_calibration": 4531,
+    "model_validation": 4441,
+    "probability_calibration": 3417,
+    "purged": 171
+  },
+  "fit_positives": {
+    "model_validation": 246,
+    "train": 725
+  },
+  "unique_images": 37928,
+  "archived_matches": 34907,
+  "hashes": {
+    "objects.json": "695cd317149cadbe327fbc088c33b920d867ede1f7f78673e485f1268706a8aa",
+    "fit.csv.gz": "f3061ccf5d1b90cef55c6bfc6edc9757b31e74ea4a698435881bef7c8a691553",
+    "all.csv.gz": "e5489f3148fd99ff696c583034da3b755ea226808f22658f435473fcc61dd8f7"
+  }
+}
