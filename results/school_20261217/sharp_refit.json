@@ -1,0 +1,156 @@
+{
+  "description": "SHARP GRU V2 refit using the AIA training and model validation memberships. Validation log losses are for model selection only.",
+  "summary": {
+    "24": {
+      "train": 27437,
+      "validation": 4441,
+      "predicted": 74177,
+      "normalization": "4f636338d4ca2a54015456d1ff3c073edf8f712fa252ba5fa04ec91826b36760",
+      "seeds": [
+        {
+          "seed": 17,
+          "epochs": 10,
+          "best_epoch": 5,
+          "best_validation_log_loss": 0.1326299212325673,
+          "checkpoint": "d1395d60ad2f4c07d1e426c0536322cebf815dc1bf4e9da08d0f0d1cd9c6d330",
+          "replayed_loss": 0.1326299212325673
+        },
+        {
+          "seed": 29,
+          "epochs": 7,
+          "best_epoch": 2,
+          "best_validation_log_loss": 0.13519867694611484,
+          "checkpoint": "bddbc708336baa73fbbadf38b06b4899a5b8c1d1400fbb6085e58772be9c85cf",
+          "replayed_loss": 0.13519867694611484
+        },
+        {
+          "seed": 43,
+          "epochs": 9,
+          "best_epoch": 4,
+          "best_validation_log_loss": 0.13247021383870217,
+          "checkpoint": "afec87581776541e978e89cafa77cabbac35b1d13af899b180797acbfba20a5f",
+          "replayed_loss": 0.13247021383870217
+        }
+      ],
+      "sha256": {
+        "validation": "563a1c5e3bcc5ce2e966b46084701e6a115495cad853f66a76fbed491ba89e16",
+        "predictions": "2d3a7b922c96414d2b21643218b0c82fe5da4a3966e5a080e3924c60a88497e1"
+      }
+    },
+    "3": {
+      "train": 28469,
+      "validation": 4729,
+      "predicted": 78953,
+      "normalization": "7854883ab3de09a376550675345e32d2c7c285691a9ce9907184a015e4a44a49",
+      "seeds": [
+        {
+          "seed": 17,
+          "epochs": 15,
+          "best_epoch": 10,
+          "best_validation_log_loss": 0.043124884642141065,
+          "checkpoint": "d72fddf5ffc167a61a759284bf02e8e1312d685d145756d2b567f723e4519886",
+          "replayed_loss": 0.043124884642141065
+        },
+        {
+          "seed": 29,
+          "epochs": 23,
+          "best_epoch": 18,
+          "best_validation_log_loss": 0.041880517022092854,
+          "checkpoint": "f23c219be9aabe609c81447a0b509e2b88589d7b7c17e0e28dbfd78aabc797f6",
+          "replayed_loss": 0.041880517022092854
+        },
+        {
+          "seed": 43,
+          "epochs": 10,
+          "best_epoch": 5,
+          "best_validation_log_loss": 0.04261140285950643,
+          "checkpoint": "2f082feba63f940c6892bc2a19559d573b70ed158cac263f475651592d55cfa4",
+          "replayed_loss": 0.04261140285950643
+        }
+      ],
+      "sha256": {
+        "validation": "6d07c464feb4c868b47dae6593727a86389ac9844b10f38d83ce6df8993e870f",
+        "predictions": "3434255b9aab8ac811b6f56b70ef2bdeef8c180e35d6458a3b08a68cdfae9ea1"
+      }
+    }
+  },
+  "contract": {
+    "inputs": {
+      "archive": "a1d4d3d36e9851a3c9b313b45ac4f99e75c487a1694e1570cc7fa52026a81140",
+      "hashes": {
+        "cycle24/sharp16_raw_three_slot.npy": "569daffd16b2e033dd91cfd4ae2876ddf0951c57f135164ef063c589abf40d01",
+        "graybox/sharp.npy": "c9921be7b7fe381b43436a0e927d15d84de83e15376025ae0d8a79a6ef917639",
+        "README.txt": "36a276aff6d98ef08c8ceaba15952feed7da10ef1e3a2173641c5c73044555cd"
+      },
+      "index": "7e72fddc25da3a1c11b4e14ab29eb7e751f25621ce1bdcea386e2b4ff63fc21f",
+      "later": {
+        "primary_cycle25": {
+          "rows": 45403,
+          "array_sha256": "21746e63ced9ae290d3332c6219502f42a4ff5f39a38fb5c485d682c075b54e2",
+          "index_sha256": "69aa3296579152cf6abefe5ed8109030665333f205364b5ce370a63c31c93e43",
+          "matched": {
+            "3": 45403,
+            "24": 45403
+          }
+        },
+        "supplementary_2026": {
+          "rows": 12159,
+          "array_sha256": "d4c930a7019514dd0dad6636feb4886bdd3882411fef93f5ee44f1d23b6bc564",
+          "index_sha256": "1b6fe42109d8c0a472d3e77d4de84137eb83afec44facd1964b8c338febe145a",
+          "matched": {
+            "3": 12159,
+            "24": 12159
+          }
+        }
+      },
+      "membership": {
+        "3": {
+          "roles": {
+            "retrospective_cycle25": 44735,
+            "train": 28469,
+            "policy_validation": 13485,
+            "supplementary_2026": 12097,
+            "conformal_calibration": 4732,
+            "model_validation": 4729,
+            "probability_calibration": 3904,
+            "unknown": 1163,
+            "purged": 119
+          },
+          "all_sha256": "024f5fef93970188915a09e494e7d2b3b4aa8b82884694fac0ac50577982e9d6",
+          "fit_sha256": "a4b929254dc0cb76c695fab1227c3f3fa55bd08b42e9f6479b13ee4b05acce42"
+        },
+        "24": {
+          "roles": {
+            "retrospective_cycle25": 41101,
+            "train": 27437,
+            "policy_validation": 13320,
+            "supplementary_2026": 11808,
+            "unknown": 7207,
+            "conformal_calibration": 4531,
+            "model_validation": 4441,
+            "probability_calibration": 3417,
+            "purged": 171
+          },
+          "all_sha256": "e5489f3148fd99ff696c583034da3b755ea226808f22658f435473fcc61dd8f7",
+          "fit_sha256": "f3061ccf5d1b90cef55c6bfc6edc9757b31e74ea4a698435881bef7c8a691553"
+        }
+      }
+    },
+    "torch": "2.8.0+cu128",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "device": "NVIDIA RTX 4500 Ada Generation",
+    "epochs": 30,
+    "seeds": [
+      17,
+      29,
+      43
+    ],
+    "code": {
+      "sharp_refit.py": "cbb748228cd79ca19c9858ff6fda98f849722959002d01661eb9dd20e898cd8f",
+      "verify_sharp_inputs.py": "7ac4871fe006acc127347ea7ba168e02330c8abbdc121ccb1e0016d5bf1a303b",
+      "scripts/train_multihorizon_sharp.py": "ff031228430e7f65962380d03f058daa53b766ade49e1f3a8b19b8e07dc454b0",
+      "scripts/train_sharp_temporal.py": "f73ac013d390d87db9b16d838294ffc40227b85e37510b537e2003931c8c634d"
+    }
+  }
+}
