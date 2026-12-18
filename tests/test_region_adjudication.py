@@ -134,5 +134,19 @@ class RegionAdjudicationTests(unittest.TestCase):
             apply_decisions(science, decision)
 
 
+
+class PaddedEventNumbers(unittest.TestCase):
+    def test_padded_event_numbers_in_both_readers(self):
+        from scripts.verify_adjudicated_outcomes import raw_report
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "20220118events.txt"
+            numbers = ["   1", "  25", " 670", "1000"]
+            path.write_text(":Date: 2022 01 18\n" + "\n".join(report_line(bin=n) for n in numbers))
+            frame = parse_report(path)
+            self.assertEqual(list(frame.event_bin), ["1", "25", "670", "1000"])
+            self.assertEqual(list(frame.group_id), [x["group"] for x in raw_report(path)])
+            self.assertEqual(len(raw_report(path, padded=False)), 1)
+
+
 if __name__ == "__main__":
     unittest.main()

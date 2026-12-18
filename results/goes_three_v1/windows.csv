@@ -1,0 +1,4 @@
+hours,windows,positive,negative,unknown,patch_difference,new_positive,new_negative,reference_alert_on_negative,scheduled_checked
+3,153366,1037,150768,1561,559,9,121,60,112270
+24,153366,5160,138630,9576,2324,35,686,189,106226
+72,153366,10515,121080,21771,4244,74,1482,430,96596

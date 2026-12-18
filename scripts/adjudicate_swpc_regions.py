@@ -25,7 +25,7 @@ except ModuleNotFoundError:
     from build_dataset_inventory import write_csv
     from audit_swpc_label_disagreements import BASE
 
-POLICY = "swpc_exact_peak_region_v1"
+POLICY = "swpc_exact_peak_region_v2"
 COLUMNS = ["row_id", "date", "group_id", "event_bin", "selected", "type", "observatory",
            "quality", "start_raw", "peak_raw", "end_raw", "start_utc", "peak_utc", "end_utc",
            "exact_start_peak", "source_time_problem", "flare_class", "region", "raw_line"]
@@ -40,14 +40,14 @@ def clock(day, value):
     return day + pd.Timedelta(hours=hh, minutes=mm)
 
 
-def parse_report(path):
+def parse_report(path, *, padded=True):
     day = pd.Timestamp(path.name[:8], tz="UTC")
     text = path.read_text()
     if f":Date: {day:%Y %m %d}" not in text:
         raise ValueError(f"Report date mismatch: {path.name}")
     rows = []
     for number, line in enumerate(text.splitlines(), 1):
-        if not re.match(r"^\d{4}\s", line):
+        if not (len(line)>4 and line[4].isspace() and (line[:4].lstrip() if padded else line[:4]).isdigit()):
             continue
         expanded_cme = (line[43:46] == "CME" and line[48:58] == "XUV,EUV,UV" and len(line) in (82, 83))
         if (len(line) > 80 and not expanded_cme) or not re.fullmatch(r"[A-Z]{3}", line[43:46]):
@@ -85,7 +85,7 @@ def parse_report(path):
         if kind == "XRA" and not re.fullmatch(r"[ABCMX]\d+(?:\.\d+)?", cls):
             raise ValueError(f"Invalid XRA class: {path.name}:{number}")
         rows.append({"row_id": f"{path.name}:{number}", "date": f"{day:%Y%m%d}",
-            "group_id": f"{day:%Y%m%d}:{line80[:4]}", "event_bin": line80[:4],
+            "group_id": f"{day:%Y%m%d}:{line80[:4].strip()}", "event_bin": line80[:4].strip(),
             "selected": line80[5] == "+", "type": kind, "observatory": line80[34:37],
             "quality": line80[39].strip(), "start_raw": start_raw, "peak_raw": peak_raw,
             "end_raw": end_raw, "start_utc": start, "peak_utc": peak, "end_utc": end,

@@ -25,11 +25,11 @@ def check(condition, description):
         raise AssertionError(description)
 
 
-def raw_report(path):
+def raw_report(path, *, padded=True):
     day = datetime.strptime(path.name[:8], "%Y%m%d").replace(tzinfo=timezone.utc)
     rows = []
     for n, line in enumerate(path.read_text().splitlines(), 1):
-        if not re.match(r"^\d{4}\s", line):
+        if not re.match(r"^(?=.{4}\s) *\d{1,4}\s" if padded else r"^\d{4}\s", line):
             continue
         tokens = list(re.finditer(r"\S+", line))
         words = [m.group() for m in tokens]
@@ -99,7 +99,7 @@ def main():
     for item in receipt["sources"]:
         path = args.source_dir / item["file"]
         check(sha(path) == item["sha256"], f"Raw source checksum {path.name}")
-        raw.extend(raw_report(path))
+        raw.extend(raw_report(path, padded=adj["policy"] != "swpc_exact_peak_region_v1"))
     rows = pd.DataFrame(raw).set_index("id", drop=False)
     for col in ["start", "peak", "end"]:
         rows[col] = pd.to_datetime(rows[col], utc=True)
