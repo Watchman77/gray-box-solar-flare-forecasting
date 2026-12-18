@@ -1,0 +1,1330 @@
+{
+  "3": {
+    "audit": {
+      "roles": {
+        "train": {
+          "n": 28469,
+          "positive": 138,
+          "regions": 638,
+          "events": 81,
+          "mature_at_or_after_boundary": 0
+        },
+        "model_validation": {
+          "n": 4729,
+          "positive": 60,
+          "regions": 103,
+          "events": 41,
+          "mature_at_or_after_boundary": 0
+        },
+        "probability_calibration": {
+          "n": 3904,
+          "positive": 23,
+          "regions": 82,
+          "events": 15,
+          "mature_at_or_after_boundary": 0
+        },
+        "conformal_calibration": {
+          "n": 4732,
+          "positive": 47,
+          "regions": 98,
+          "events": 27,
+          "mature_at_or_after_boundary": 0
+        },
+        "policy_validation": {
+          "n": 13485,
+          "positive": 47,
+          "regions": 315,
+          "events": 32,
+          "mature_at_or_after_boundary": 0
+        },
+        "retrospective_cycle25": {
+          "n": 44735,
+          "positive": 341,
+          "regions": 985,
+          "events": 220,
+          "mature_at_or_after_boundary": 0
+        },
+        "supplementary_2026": {
+          "n": 12097,
+          "positive": 146,
+          "regions": 128,
+          "events": 105,
+          "mature_at_or_after_boundary": 0
+        }
+      },
+      "overlap": {
+        "train / model_validation": {
+          "regions": 2,
+          "primary_events": 0
+        },
+        "probability_calibration / conformal_calibration": {
+          "regions": 2,
+          "primary_events": 0
+        }
+      },
+      "manifest": "024f5fef93970188915a09e494e7d2b3b4aa8b82884694fac0ac50577982e9d6"
+    },
+    "inputs": {
+      "AIA": "6141158e6c2838c9e0c2445d99dee9a42415fae0b3a6dcc279f4bf5d87d18925",
+      "SHARP": "3434255b9aab8ac811b6f56b70ef2bdeef8c180e35d6458a3b08a68cdfae9ea1"
+    },
+    "methods": {
+      "SHARP": "platt",
+      "AIA": "raw",
+      "Fusion": "platt"
+    },
+    "periods": {
+      "retrospective_cycle25": {
+        "n": 44735,
+        "positive": 341,
+        "regions": 985,
+        "branches": {
+          "SHARP": {
+            "raw": {
+              "brier": 0.007288047589111855,
+              "log_loss": 0.03549589781725383
+            },
+            "calibrated": {
+              "brier": 0.007374160699655302,
+              "log_loss": 0.0364493125757028
+            },
+            "raw_AP": 0.10109424995882396,
+            "raw_AUROC": 0.8975080778266911,
+            "sets": {
+              "pooled_0.1": {
+                "coverage": 0.8733430200067062,
+                "positive_coverage": 0.0,
+                "negative_coverage": 0.880051358291661,
+                "mean_size": 0.875734883201073,
+                "empty": 5559
+              },
+              "pooled_0.05": {
+                "coverage": 0.9386610036883871,
+                "positive_coverage": 0.0,
+                "negative_coverage": 0.9458710636572509,
+                "mean_size": 0.9429976528445289,
+                "empty": 2550
+              },
+              "class_conditional_0.1": {
+                "coverage": 0.8681345702470101,
+                "positive_coverage": 0.7859237536656891,
+                "negative_coverage": 0.8687660494661441,
+                "mean_size": 1.0283223426846988,
+                "empty": 0
+              },
+              "class_conditional_0.05": {
+                "coverage": 0.9320889683692858,
+                "positive_coverage": 0.7888563049853372,
+                "negative_coverage": 0.9331891697076181,
+                "mean_size": 1.0954733430200068,
+                "empty": 0
+              }
+            }
+          },
+          "AIA": {
+            "raw": {
+              "brier": 0.007551386419859678,
+              "log_loss": 0.045527763209497384
+            },
+            "calibrated": {
+              "brier": 0.007551386419859678,
+              "log_loss": 0.045527763209497384
+            },
+            "raw_AP": 0.018195120271067074,
+            "raw_AUROC": 0.7064243576283128,
+            "sets": {
+              "pooled_0.1": {
+                "coverage": 0.9434670839387505,
+                "positive_coverage": 0.0,
+                "negative_coverage": 0.9507140604586205,
+                "mean_size": 0.9502179501508886,
+                "empty": 2227
+              },
+              "pooled_0.05": {
+                "coverage": 0.9702246563093775,
+                "positive_coverage": 0.0,
+                "negative_coverage": 0.977677163580664,
+                "mean_size": 0.9775790767855147,
+                "empty": 1003
+              },
+              "class_conditional_0.1": {
+                "coverage": 0.9427741142282329,
+                "positive_coverage": 0.5513196480938416,
+                "negative_coverage": 0.945780961391179,
+                "mean_size": 1.217614842964122,
+                "empty": 0
+              },
+              "class_conditional_0.05": {
+                "coverage": 0.9714094109757461,
+                "positive_coverage": 0.9237536656891495,
+                "negative_coverage": 0.9717754651529485,
+                "mean_size": 1.6413099362914945,
+                "empty": 0
+              }
+            }
+          },
+          "Fusion": {
+            "raw": {
+              "brier": 0.007318356989551432,
+              "log_loss": 0.03635585935889415
+            },
+            "calibrated": {
+              "brier": 0.007758575595631116,
+              "log_loss": 0.042367267117146515
+            },
+            "raw_AP": 0.0966526919236215,
+            "raw_AUROC": 0.8758043311710111,
+            "sets": {
+              "pooled_0.1": {
+                "coverage": 0.8988711299877054,
+                "positive_coverage": 0.0,
+                "negative_coverage": 0.9057755552552147,
+                "mean_size": 0.9018441935844417,
+                "empty": 4391
+              },
+              "pooled_0.05": {
+                "coverage": 0.9474013635855594,
+                "positive_coverage": 0.0,
+                "negative_coverage": 0.9546785601657881,
+                "mean_size": 0.9519391974963675,
+                "empty": 2150
+              },
+              "class_conditional_0.1": {
+                "coverage": 0.8985581759248911,
+                "positive_coverage": 0.7595307917888563,
+                "negative_coverage": 0.8996260755958012,
+                "mean_size": 1.1126187548899071,
+                "empty": 0
+              },
+              "class_conditional_0.05": {
+                "coverage": 0.9448306694981559,
+                "positive_coverage": 0.7683284457478006,
+                "negative_coverage": 0.946186421588503,
+                "mean_size": 1.1666703923102717,
+                "empty": 0
+              }
+            }
+          }
+        },
+        "fusion_minus_SHARP": {
+          "brier": 0.00038441489597581364,
+          "region_percentile95": [
+            0.0001443436960848833,
+            0.0006345206996788867
+          ]
+        },
+        "fusion_minus_AIA": {
+          "brier": 0.00020718917577143732,
+          "region_percentile95": [
+            -0.0002884242092982628,
+            0.0006673156564314093
+          ]
+        }
+      },
+      "retrospective_cycle25_sensitivity": {
+        "n": 44735,
+        "positive": 341,
+        "regions": 985,
+        "branches": {
+          "SHARP": {
+            "raw": {
+              "brier": 0.007288047589111855,
+              "log_loss": 0.03549589781725383
+            },
+            "calibrated": {
+              "brier": 0.007374160699655302,
+              "log_loss": 0.0364493125757028
+            },
+            "raw_AP": 0.10109424995882396,
+            "raw_AUROC": 0.8975080778266911,
+            "sets": {
+              "pooled_0.1": {
+                "coverage": 0.8733430200067062,
+                "positive_coverage": 0.0,
+                "negative_coverage": 0.880051358291661,
+                "mean_size": 0.875734883201073,
+                "empty": 5559
+              },
+              "pooled_0.05": {
+                "coverage": 0.9386610036883871,
+                "positive_coverage": 0.0,
+                "negative_coverage": 0.9458710636572509,
+                "mean_size": 0.9429976528445289,
+                "empty": 2550
+              },
+              "class_conditional_0.1": {
+                "coverage": 0.8681345702470101,
+                "positive_coverage": 0.7859237536656891,
+                "negative_coverage": 0.8687660494661441,
+                "mean_size": 1.0283223426846988,
+                "empty": 0
+              },
+              "class_conditional_0.05": {
+                "coverage": 0.9320889683692858,
+                "positive_coverage": 0.7888563049853372,
+                "negative_coverage": 0.9331891697076181,
+                "mean_size": 1.0954733430200068,
+                "empty": 0
+              }
+            }
+          },
+          "AIA": {
+            "raw": {
+              "brier": 0.007551386419859678,
+              "log_loss": 0.045527763209497384
+            },
+            "calibrated": {
+              "brier": 0.007551386419859678,
+              "log_loss": 0.045527763209497384
+            },
+            "raw_AP": 0.018195120271067074,
+            "raw_AUROC": 0.7064243576283128,
+            "sets": {
+              "pooled_0.1": {
+                "coverage": 0.9434670839387505,
+                "positive_coverage": 0.0,
+                "negative_coverage": 0.9507140604586205,
+                "mean_size": 0.9502179501508886,
+                "empty": 2227
+              },
+              "pooled_0.05": {
+                "coverage": 0.9702246563093775,
+                "positive_coverage": 0.0,
+                "negative_coverage": 0.977677163580664,
+                "mean_size": 0.9775790767855147,
+                "empty": 1003
+              },
+              "class_conditional_0.1": {
+                "coverage": 0.9427741142282329,
+                "positive_coverage": 0.5513196480938416,
+                "negative_coverage": 0.945780961391179,
+                "mean_size": 1.217614842964122,
+                "empty": 0
+              },
+              "class_conditional_0.05": {
+                "coverage": 0.9714094109757461,
+                "positive_coverage": 0.9237536656891495,
+                "negative_coverage": 0.9717754651529485,
+                "mean_size": 1.6413099362914945,
+                "empty": 0
+              }
+            }
+          },
+          "Fusion": {
+            "raw": {
+              "brier": 0.007318356989551432,
+              "log_loss": 0.03635585935889415
+            },
+            "calibrated": {
+              "brier": 0.007758575595631116,
+              "log_loss": 0.042367267117146515
+            },
+            "raw_AP": 0.0966526919236215,
+            "raw_AUROC": 0.8758043311710111,
+            "sets": {
+              "pooled_0.1": {
+                "coverage": 0.8988711299877054,
+                "positive_coverage": 0.0,
+                "negative_coverage": 0.9057755552552147,
+                "mean_size": 0.9018441935844417,
+                "empty": 4391
+              },
+              "pooled_0.05": {
+                "coverage": 0.9474013635855594,
+                "positive_coverage": 0.0,
+                "negative_coverage": 0.9546785601657881,
+                "mean_size": 0.9519391974963675,
+                "empty": 2150
+              },
+              "class_conditional_0.1": {
+                "coverage": 0.8985581759248911,
+                "positive_coverage": 0.7595307917888563,
+                "negative_coverage": 0.8996260755958012,
+                "mean_size": 1.1126187548899071,
+                "empty": 0
+              },
+              "class_conditional_0.05": {
+                "coverage": 0.9448306694981559,
+                "positive_coverage": 0.7683284457478006,
+                "negative_coverage": 0.946186421588503,
+                "mean_size": 1.1666703923102717,
+                "empty": 0
+              }
+            }
+          }
+        },
+        "fusion_minus_SHARP": {
+          "brier": 0.00038441489597581364,
+          "region_percentile95": [
+            0.0001443436960848833,
+            0.0006345206996788867
+          ]
+        },
+        "fusion_minus_AIA": {
+          "brier": 0.00020718917577143732,
+          "region_percentile95": [
+            -0.0002884242092982628,
+            0.0006673156564314093
+          ]
+        }
+      },
+      "supplementary_2026": {
+        "n": 12097,
+        "positive": 146,
+        "regions": 128,
+        "branches": {
+          "SHARP": {
+            "raw": {
+              "brier": 0.011487150206029924,
+              "log_loss": 0.06049057469101742
+            },
+            "calibrated": {
+              "brier": 0.011412296350159135,
+              "log_loss": 0.06241021015174418
+            },
+            "raw_AP": 0.12539758323140396,
+            "raw_AUROC": 0.8809837659025496,
+            "sets": {
+              "pooled_0.1": {
+                "coverage": 0.9367611804579647,
+                "positive_coverage": 0.0,
+                "negative_coverage": 0.9482051711153878,
+                "mean_size": 0.943457055468298,
+                "empty": 684
+              },
+              "pooled_0.05": {
+                "coverage": 0.9649499876002314,
+                "positive_coverage": 0.0,
+                "negative_coverage": 0.9767383482553761,
+                "mean_size": 0.9735471604530048,
+                "empty": 320
+              },
+              "class_conditional_0.1": {
+                "coverage": 0.9360998594692899,
+                "positive_coverage": 0.5273972602739726,
+                "negative_coverage": 0.9410927955819597,
+                "mean_size": 1.018847648177234,
+                "empty": 0
+              },
+              "class_conditional_0.05": {
+                "coverage": 0.9680085971728528,
+                "positive_coverage": 0.5273972602739726,
+                "negative_coverage": 0.9733913480043511,
+                "mean_size": 1.0531536744647434,
+                "empty": 0
+              }
+            }
+          },
+          "AIA": {
+            "raw": {
+              "brier": 0.012040512249088774,
+              "log_loss": 0.08568744867286379
+            },
+            "calibrated": {
+              "brier": 0.012040512249088774,
+              "log_loss": 0.08568744867286379
+            },
+            "raw_AP": 0.05798445675993752,
+            "raw_AUROC": 0.7806230463891942,
+            "sets": {
+              "pooled_0.1": {
+                "coverage": 0.9879308919566835,
+                "positive_coverage": 0.0,
+                "negative_coverage": 1.0,
+                "mean_size": 1.0,
+                "empty": 0
+              },
+              "pooled_0.05": {
+                "coverage": 0.9879308919566835,
+                "positive_coverage": 0.0,
+                "negative_coverage": 1.0,
+                "mean_size": 1.0,
+                "empty": 0
+              },
+              "class_conditional_0.1": {
+                "coverage": 0.9884268826981897,
+                "positive_coverage": 0.0410958904109589,
+                "negative_coverage": 1.0,
+                "mean_size": 1.0060345540216582,
+                "empty": 0
+              },
+              "class_conditional_0.05": {
+                "coverage": 0.9941307762255105,
+                "positive_coverage": 0.5136986301369864,
+                "negative_coverage": 1.0,
+                "mean_size": 1.1069686699181616,
+                "empty": 0
+              }
+            }
+          },
+          "Fusion": {
+            "raw": {
+              "brier": 0.011713687984662567,
+              "log_loss": 0.06433739029601449
+            },
+            "calibrated": {
+              "brier": 0.011471327102889766,
+              "log_loss": 0.08997016358482492
+            },
+            "raw_AP": 0.1283582825907485,
+            "raw_AUROC": 0.8806840259828089,
+            "sets": {
+              "pooled_0.1": {
+                "coverage": 0.9596594196908325,
+                "positive_coverage": 0.0,
+                "negative_coverage": 0.9713831478537361,
+                "mean_size": 0.9679259320492685,
+                "empty": 388
+              },
+              "pooled_0.05": {
+                "coverage": 0.9729685045879144,
+                "positive_coverage": 0.0,
+                "negative_coverage": 0.9848548238641118,
+                "mean_size": 0.982061668182194,
+                "empty": 217
+              },
+              "class_conditional_0.1": {
+                "coverage": 0.9635446804992973,
+                "positive_coverage": 0.4452054794520548,
+                "negative_coverage": 0.9698769977407748,
+                "mean_size": 1.0213276018847648,
+                "empty": 0
+              },
+              "class_conditional_0.05": {
+                "coverage": 0.9760271141605357,
+                "positive_coverage": 0.4452054794520548,
+                "negative_coverage": 0.9825119236883942,
+                "mean_size": 1.0362073241299496,
+                "empty": 0
+              }
+            }
+          }
+        },
+        "fusion_minus_SHARP": {
+          "brier": 5.9030752730632954e-05,
+          "region_percentile95": [
+            -8.392549630585743e-05,
+            0.00023803178708564727
+          ]
+        },
+        "fusion_minus_AIA": {
+          "brier": -0.0005691851461990082,
+          "region_percentile95": [
+            -0.0014724175670135526,
+            0.00018826356262353395
+          ]
+        }
+      },
+      "supplementary_2026_sensitivity": {
+        "n": 12097,
+        "positive": 146,
+        "regions": 128,
+        "branches": {
+          "SHARP": {
+            "raw": {
+              "brier": 0.011487150206029924,
+              "log_loss": 0.06049057469101742
+            },
+            "calibrated": {
+              "brier": 0.011412296350159135,
+              "log_loss": 0.06241021015174418
+            },
+            "raw_AP": 0.12539758323140396,
+            "raw_AUROC": 0.8809837659025496,
+            "sets": {
+              "pooled_0.1": {
+                "coverage": 0.9367611804579647,
+                "positive_coverage": 0.0,
+                "negative_coverage": 0.9482051711153878,
+                "mean_size": 0.943457055468298,
+                "empty": 684
+              },
+              "pooled_0.05": {
+                "coverage": 0.9649499876002314,
+                "positive_coverage": 0.0,
+                "negative_coverage": 0.9767383482553761,
+                "mean_size": 0.9735471604530048,
+                "empty": 320
+              },
+              "class_conditional_0.1": {
+                "coverage": 0.9360998594692899,
+                "positive_coverage": 0.5273972602739726,
+                "negative_coverage": 0.9410927955819597,
+                "mean_size": 1.018847648177234,
+                "empty": 0
+              },
+              "class_conditional_0.05": {
+                "coverage": 0.9680085971728528,
+                "positive_coverage": 0.5273972602739726,
+                "negative_coverage": 0.9733913480043511,
+                "mean_size": 1.0531536744647434,
+                "empty": 0
+              }
+            }
+          },
+          "AIA": {
+            "raw": {
+              "brier": 0.012040512249088774,
+              "log_loss": 0.08568744867286379
+            },
+            "calibrated": {
+              "brier": 0.012040512249088774,
+              "log_loss": 0.08568744867286379
+            },
+            "raw_AP": 0.05798445675993752,
+            "raw_AUROC": 0.7806230463891942,
+            "sets": {
+              "pooled_0.1": {
+                "coverage": 0.9879308919566835,
+                "positive_coverage": 0.0,
+                "negative_coverage": 1.0,
+                "mean_size": 1.0,
+                "empty": 0
+              },
+              "pooled_0.05": {
+                "coverage": 0.9879308919566835,
+                "positive_coverage": 0.0,
+                "negative_coverage": 1.0,
+                "mean_size": 1.0,
+                "empty": 0
+              },
+              "class_conditional_0.1": {
+                "coverage": 0.9884268826981897,
+                "positive_coverage": 0.0410958904109589,
+                "negative_coverage": 1.0,
+                "mean_size": 1.0060345540216582,
+                "empty": 0
+              },
+              "class_conditional_0.05": {
+                "coverage": 0.9941307762255105,
+                "positive_coverage": 0.5136986301369864,
+                "negative_coverage": 1.0,
+                "mean_size": 1.1069686699181616,
+                "empty": 0
+              }
+            }
+          },
+          "Fusion": {
+            "raw": {
+              "brier": 0.011713687984662567,
+              "log_loss": 0.06433739029601449
+            },
+            "calibrated": {
+              "brier": 0.011471327102889766,
+              "log_loss": 0.08997016358482492
+            },
+            "raw_AP": 0.1283582825907485,
+            "raw_AUROC": 0.8806840259828089,
+            "sets": {
+              "pooled_0.1": {
+                "coverage": 0.9596594196908325,
+                "positive_coverage": 0.0,
+                "negative_coverage": 0.9713831478537361,
+                "mean_size": 0.9679259320492685,
+                "empty": 388
+              },
+              "pooled_0.05": {
+                "coverage": 0.9729685045879144,
+                "positive_coverage": 0.0,
+                "negative_coverage": 0.9848548238641118,
+                "mean_size": 0.982061668182194,
+                "empty": 217
+              },
+              "class_conditional_0.1": {
+                "coverage": 0.9635446804992973,
+                "positive_coverage": 0.4452054794520548,
+                "negative_coverage": 0.9698769977407748,
+                "mean_size": 1.0213276018847648,
+                "empty": 0
+              },
+              "class_conditional_0.05": {
+                "coverage": 0.9760271141605357,
+                "positive_coverage": 0.4452054794520548,
+                "negative_coverage": 0.9825119236883942,
+                "mean_size": 1.0362073241299496,
+                "empty": 0
+              }
+            }
+          }
+        },
+        "fusion_minus_SHARP": {
+          "brier": 5.9030752730632954e-05,
+          "region_percentile95": [
+            -8.392549630585743e-05,
+            0.00023803178708564727
+          ]
+        },
+        "fusion_minus_AIA": {
+          "brier": -0.0005691851461990082,
+          "region_percentile95": [
+            -0.0014724175670135526,
+            0.00018826356262353395
+          ]
+        }
+      }
+    },
+    "table_sha256": "6d2e362d76a44d0a224d9baf109a4b4ee84d46ee2a268b56c5b991a56ade593e"
+  },
+  "24": {
+    "audit": {
+      "roles": {
+        "train": {
+          "n": 27437,
+          "positive": 725,
+          "regions": 636,
+          "events": 107,
+          "mature_at_or_after_boundary": 0
+        },
+        "model_validation": {
+          "n": 4441,
+          "positive": 246,
+          "regions": 103,
+          "events": 53,
+          "mature_at_or_after_boundary": 0
+        },
+        "probability_calibration": {
+          "n": 3417,
+          "positive": 106,
+          "regions": 80,
+          "events": 28,
+          "mature_at_or_after_boundary": 0
+        },
+        "conformal_calibration": {
+          "n": 4531,
+          "positive": 201,
+          "regions": 98,
+          "events": 39,
+          "mature_at_or_after_boundary": 0
+        },
+        "policy_validation": {
+          "n": 13320,
+          "positive": 171,
+          "regions": 315,
+          "events": 51,
+          "mature_at_or_after_boundary": 0
+        },
+        "retrospective_cycle25": {
+          "n": 41101,
+          "positive": 1825,
+          "regions": 981,
+          "events": 345,
+          "mature_at_or_after_boundary": 0
+        },
+        "supplementary_2026": {
+          "n": 11808,
+          "positive": 544,
+          "regions": 128,
+          "events": 127,
+          "mature_at_or_after_boundary": 0
+        }
+      },
+      "overlap": {
+        "probability_calibration / conformal_calibration": {
+          "regions": 1,
+          "primary_events": 0
+        }
+      },
+      "manifest": "e5489f3148fd99ff696c583034da3b755ea226808f22658f435473fcc61dd8f7"
+    },
+    "inputs": {
+      "AIA": "14f4d277cfddd5653c6c07d2b2823807194c44b33cec621dcc6ce639c5c3a03c",
+      "SHARP": "2d3a7b922c96414d2b21643218b0c82fe5da4a3966e5a080e3924c60a88497e1"
+    },
+    "methods": {
+      "SHARP": "raw",
+      "AIA": "raw",
+      "Fusion": "platt"
+    },
+    "periods": {
+      "retrospective_cycle25": {
+        "n": 41101,
+        "positive": 1825,
+        "regions": 981,
+        "branches": {
+          "SHARP": {
+            "raw": {
+              "brier": 0.03666684888853451,
+              "log_loss": 0.1347356986333276
+            },
+            "calibrated": {
+              "brier": 0.03666684888853451,
+              "log_loss": 0.1347356986333276
+            },
+            "raw_AP": 0.30304226101363824,
+            "raw_AUROC": 0.8890079340166605,
+            "sets": {
+              "pooled_0.1": {
+                "coverage": 0.8713413298946497,
+                "positive_coverage": 0.0,
+                "negative_coverage": 0.9118291068336898,
+                "mean_size": 0.8898323641760542,
+                "empty": 4528
+              },
+              "pooled_0.05": {
+                "coverage": 0.9310235760687088,
+                "positive_coverage": 0.012602739726027398,
+                "negative_coverage": 0.9736989510133415,
+                "mean_size": 0.9626773071214813,
+                "empty": 1534
+              },
+              "class_conditional_0.1": {
+                "coverage": 0.8576676966497165,
+                "positive_coverage": 0.7035616438356165,
+                "negative_coverage": 0.8648283939301354,
+                "mean_size": 0.9940634047833387,
+                "empty": 244
+              },
+              "class_conditional_0.05": {
+                "coverage": 0.9157198121700202,
+                "positive_coverage": 0.7441095890410959,
+                "negative_coverage": 0.9236938588450962,
+                "mean_size": 1.081092917447264,
+                "empty": 0
+              }
+            }
+          },
+          "AIA": {
+            "raw": {
+              "brier": 0.04216795097145239,
+              "log_loss": 0.18467506283108784
+            },
+            "calibrated": {
+              "brier": 0.04216795097145239,
+              "log_loss": 0.18467506283108784
+            },
+            "raw_AP": 0.08135478995165915,
+            "raw_AUROC": 0.6798089111549177,
+            "sets": {
+              "pooled_0.1": {
+                "coverage": 0.9165227123427654,
+                "positive_coverage": 0.0,
+                "negative_coverage": 0.9591098889907322,
+                "mean_size": 0.9568137028296149,
+                "empty": 1775
+              },
+              "pooled_0.05": {
+                "coverage": 0.9478358190798277,
+                "positive_coverage": 0.0,
+                "negative_coverage": 0.991877991648844,
+                "mean_size": 0.991508722415513,
+                "empty": 349
+              },
+              "class_conditional_0.1": {
+                "coverage": 0.9209508284469964,
+                "positive_coverage": 0.5693150684931507,
+                "negative_coverage": 0.9372899480598839,
+                "mean_size": 1.25517627308338,
+                "empty": 0
+              },
+              "class_conditional_0.05": {
+                "coverage": 0.9543076810783193,
+                "positive_coverage": 0.7824657534246575,
+                "negative_coverage": 0.9622924941440065,
+                "mean_size": 1.5308629960341598,
+                "empty": 0
+              }
+            }
+          },
+          "Fusion": {
+            "raw": {
+              "brier": 0.03729976496368429,
+              "log_loss": 0.13929074956224027
+            },
+            "calibrated": {
+              "brier": 0.03879467418216792,
+              "log_loss": 0.1605024724266103
+            },
+            "raw_AP": 0.28016717620459247,
+            "raw_AUROC": 0.871687321338138,
+            "sets": {
+              "pooled_0.1": {
+                "coverage": 0.8864261210189534,
+                "positive_coverage": 0.0,
+                "negative_coverage": 0.9276148283939302,
+                "mean_size": 0.9086153621566385,
+                "empty": 3756
+              },
+              "pooled_0.05": {
+                "coverage": 0.9375927593002603,
+                "positive_coverage": 0.09150684931506849,
+                "negative_coverage": 0.976907017007842,
+                "mean_size": 0.9738935792316489,
+                "empty": 1073
+              },
+              "class_conditional_0.1": {
+                "coverage": 0.8746015912021605,
+                "positive_coverage": 0.6416438356164383,
+                "negative_coverage": 0.8854262144821264,
+                "mean_size": 1.0243546385732707,
+                "empty": 0
+              },
+              "class_conditional_0.05": {
+                "coverage": 0.9282012603099681,
+                "positive_coverage": 0.72,
+                "negative_coverage": 0.9378755474080863,
+                "mean_size": 1.1252037663317194,
+                "empty": 0
+              }
+            }
+          }
+        },
+        "fusion_minus_SHARP": {
+          "brier": 0.0021278252936333965,
+          "region_percentile95": [
+            0.0009510800547945311,
+            0.0033022389850953546
+          ]
+        },
+        "fusion_minus_AIA": {
+          "brier": -0.0033732767892844778,
+          "region_percentile95": [
+            -0.007490461796292161,
+            0.0003407059416526752
+          ]
+        }
+      },
+      "retrospective_cycle25_sensitivity": {
+        "n": 41101,
+        "positive": 1825,
+        "regions": 981,
+        "branches": {
+          "SHARP": {
+            "raw": {
+              "brier": 0.03666684888853451,
+              "log_loss": 0.1347356986333276
+            },
+            "calibrated": {
+              "brier": 0.03666684888853451,
+              "log_loss": 0.1347356986333276
+            },
+            "raw_AP": 0.30304226101363824,
+            "raw_AUROC": 0.8890079340166605,
+            "sets": {
+              "pooled_0.1": {
+                "coverage": 0.8713413298946497,
+                "positive_coverage": 0.0,
+                "negative_coverage": 0.9118291068336898,
+                "mean_size": 0.8898323641760542,
+                "empty": 4528
+              },
+              "pooled_0.05": {
+                "coverage": 0.9310235760687088,
+                "positive_coverage": 0.012602739726027398,
+                "negative_coverage": 0.9736989510133415,
+                "mean_size": 0.9626773071214813,
+                "empty": 1534
+              },
+              "class_conditional_0.1": {
+                "coverage": 0.8576676966497165,
+                "positive_coverage": 0.7035616438356165,
+                "negative_coverage": 0.8648283939301354,
+                "mean_size": 0.9940634047833387,
+                "empty": 244
+              },
+              "class_conditional_0.05": {
+                "coverage": 0.9157198121700202,
+                "positive_coverage": 0.7441095890410959,
+                "negative_coverage": 0.9236938588450962,
+                "mean_size": 1.081092917447264,
+                "empty": 0
+              }
+            }
+          },
+          "AIA": {
+            "raw": {
+              "brier": 0.04216795097145239,
+              "log_loss": 0.18467506283108784
+            },
+            "calibrated": {
+              "brier": 0.04216795097145239,
+              "log_loss": 0.18467506283108784
+            },
+            "raw_AP": 0.08135478995165915,
+            "raw_AUROC": 0.6798089111549177,
+            "sets": {
+              "pooled_0.1": {
+                "coverage": 0.9165227123427654,
+                "positive_coverage": 0.0,
+                "negative_coverage": 0.9591098889907322,
+                "mean_size": 0.9568137028296149,
+                "empty": 1775
+              },
+              "pooled_0.05": {
+                "coverage": 0.9478358190798277,
+                "positive_coverage": 0.0,
+                "negative_coverage": 0.991877991648844,
+                "mean_size": 0.991508722415513,
+                "empty": 349
+              },
+              "class_conditional_0.1": {
+                "coverage": 0.9209508284469964,
+                "positive_coverage": 0.5693150684931507,
+                "negative_coverage": 0.9372899480598839,
+                "mean_size": 1.25517627308338,
+                "empty": 0
+              },
+              "class_conditional_0.05": {
+                "coverage": 0.9543076810783193,
+                "positive_coverage": 0.7824657534246575,
+                "negative_coverage": 0.9622924941440065,
+                "mean_size": 1.5308629960341598,
+                "empty": 0
+              }
+            }
+          },
+          "Fusion": {
+            "raw": {
+              "brier": 0.03729976496368429,
+              "log_loss": 0.13929074956224027
+            },
+            "calibrated": {
+              "brier": 0.03879467418216792,
+              "log_loss": 0.1605024724266103
+            },
+            "raw_AP": 0.28016717620459247,
+            "raw_AUROC": 0.871687321338138,
+            "sets": {
+              "pooled_0.1": {
+                "coverage": 0.8864261210189534,
+                "positive_coverage": 0.0,
+                "negative_coverage": 0.9276148283939302,
+                "mean_size": 0.9086153621566385,
+                "empty": 3756
+              },
+              "pooled_0.05": {
+                "coverage": 0.9375927593002603,
+                "positive_coverage": 0.09150684931506849,
+                "negative_coverage": 0.976907017007842,
+                "mean_size": 0.9738935792316489,
+                "empty": 1073
+              },
+              "class_conditional_0.1": {
+                "coverage": 0.8746015912021605,
+                "positive_coverage": 0.6416438356164383,
+                "negative_coverage": 0.8854262144821264,
+                "mean_size": 1.0243546385732707,
+                "empty": 0
+              },
+              "class_conditional_0.05": {
+                "coverage": 0.9282012603099681,
+                "positive_coverage": 0.72,
+                "negative_coverage": 0.9378755474080863,
+                "mean_size": 1.1252037663317194,
+                "empty": 0
+              }
+            }
+          }
+        },
+        "fusion_minus_SHARP": {
+          "brier": 0.0021278252936333965,
+          "region_percentile95": [
+            0.0009510800547945311,
+            0.0033022389850953546
+          ]
+        },
+        "fusion_minus_AIA": {
+          "brier": -0.0033732767892844778,
+          "region_percentile95": [
+            -0.007490461796292161,
+            0.0003407059416526752
+          ]
+        }
+      },
+      "supplementary_2026": {
+        "n": 11808,
+        "positive": 544,
+        "regions": 128,
+        "branches": {
+          "SHARP": {
+            "raw": {
+              "brier": 0.03948000008777134,
+              "log_loss": 0.17686360988925562
+            },
+            "calibrated": {
+              "brier": 0.03948000008777134,
+              "log_loss": 0.17686360988925562
+            },
+            "raw_AP": 0.2652104917418178,
+            "raw_AUROC": 0.8257023612445689,
+            "sets": {
+              "pooled_0.1": {
+                "coverage": 0.9210704607046071,
+                "positive_coverage": 0.0,
+                "negative_coverage": 0.9655539772727273,
+                "mean_size": 0.9523204607046071,
+                "empty": 563
+              },
+              "pooled_0.05": {
+                "coverage": 0.9438516260162602,
+                "positive_coverage": 0.0,
+                "negative_coverage": 0.9894353693181818,
+                "mean_size": 0.9811144986449865,
+                "empty": 223
+              },
+              "class_conditional_0.1": {
+                "coverage": 0.9105691056910569,
+                "positive_coverage": 0.3786764705882353,
+                "negative_coverage": 0.9362571022727273,
+                "mean_size": 0.9961890243902439,
+                "empty": 45
+              },
+              "class_conditional_0.05": {
+                "coverage": 0.9452066395663956,
+                "positive_coverage": 0.4172794117647059,
+                "negative_coverage": 0.970703125,
+                "mean_size": 1.0490345528455285,
+                "empty": 0
+              }
+            }
+          },
+          "AIA": {
+            "raw": {
+              "brier": 0.04513515801048154,
+              "log_loss": 0.22414243733071068
+            },
+            "calibrated": {
+              "brier": 0.04513515801048154,
+              "log_loss": 0.22414243733071068
+            },
+            "raw_AP": 0.05172350211576644,
+            "raw_AUROC": 0.5127630386760528,
+            "sets": {
+              "pooled_0.1": {
+                "coverage": 0.9539295392953929,
+                "positive_coverage": 0.0,
+                "negative_coverage": 1.0,
+                "mean_size": 1.0,
+                "empty": 0
+              },
+              "pooled_0.05": {
+                "coverage": 0.9539295392953929,
+                "positive_coverage": 0.0,
+                "negative_coverage": 1.0,
+                "mean_size": 1.0,
+                "empty": 0
+              },
+              "class_conditional_0.1": {
+                "coverage": 0.9622289972899729,
+                "positive_coverage": 0.18198529411764705,
+                "negative_coverage": 0.9999112215909091,
+                "mean_size": 1.1541327913279134,
+                "empty": 0
+              },
+              "class_conditional_0.05": {
+                "coverage": 0.9728997289972899,
+                "positive_coverage": 0.4117647058823529,
+                "negative_coverage": 1.0,
+                "mean_size": 1.3958333333333333,
+                "empty": 0
+              }
+            }
+          },
+          "Fusion": {
+            "raw": {
+              "brier": 0.04117594976639584,
+              "log_loss": 0.18073031040709844
+            },
+            "calibrated": {
+              "brier": 0.040466491002849894,
+              "log_loss": 0.26045382405479417
+            },
+            "raw_AP": 0.2468514589706763,
+            "raw_AUROC": 0.7627383961397058,
+            "sets": {
+              "pooled_0.1": {
+                "coverage": 0.9352134146341463,
+                "positive_coverage": 0.0,
+                "negative_coverage": 0.9803799715909091,
+                "mean_size": 0.9698509485094851,
+                "empty": 356
+              },
+              "pooled_0.05": {
+                "coverage": 0.9480860433604336,
+                "positive_coverage": 0.02022058823529412,
+                "negative_coverage": 0.9928977272727273,
+                "mean_size": 0.9878048780487805,
+                "empty": 144
+              },
+              "class_conditional_0.1": {
+                "coverage": 0.9404640921409214,
+                "positive_coverage": 0.3290441176470588,
+                "negative_coverage": 0.9699928977272727,
+                "mean_size": 1.0051659891598916,
+                "empty": 0
+              },
+              "class_conditional_0.05": {
+                "coverage": 0.9538448509485095,
+                "positive_coverage": 0.35294117647058826,
+                "negative_coverage": 0.9828657670454546,
+                "mean_size": 1.0328590785907859,
+                "empty": 0
+              }
+            }
+          }
+        },
+        "fusion_minus_SHARP": {
+          "brier": 0.000986490915078553,
+          "region_percentile95": [
+            9.955841024079196e-05,
+            0.002104045239923036
+          ]
+        },
+        "fusion_minus_AIA": {
+          "brier": -0.004668667007631644,
+          "region_percentile95": [
+            -0.013959964248589926,
+            0.0012086269250274975
+          ]
+        }
+      },
+      "supplementary_2026_sensitivity": {
+        "n": 11808,
+        "positive": 544,
+        "regions": 128,
+        "branches": {
+          "SHARP": {
+            "raw": {
+              "brier": 0.03948000008777134,
+              "log_loss": 0.17686360988925562
+            },
+            "calibrated": {
+              "brier": 0.03948000008777134,
+              "log_loss": 0.17686360988925562
+            },
+            "raw_AP": 0.2652104917418178,
+            "raw_AUROC": 0.8257023612445689,
+            "sets": {
+              "pooled_0.1": {
+                "coverage": 0.9210704607046071,
+                "positive_coverage": 0.0,
+                "negative_coverage": 0.9655539772727273,
+                "mean_size": 0.9523204607046071,
+                "empty": 563
+              },
+              "pooled_0.05": {
+                "coverage": 0.9438516260162602,
+                "positive_coverage": 0.0,
+                "negative_coverage": 0.9894353693181818,
+                "mean_size": 0.9811144986449865,
+                "empty": 223
+              },
+              "class_conditional_0.1": {
+                "coverage": 0.9105691056910569,
+                "positive_coverage": 0.3786764705882353,
+                "negative_coverage": 0.9362571022727273,
+                "mean_size": 0.9961890243902439,
+                "empty": 45
+              },
+              "class_conditional_0.05": {
+                "coverage": 0.9452066395663956,
+                "positive_coverage": 0.4172794117647059,
+                "negative_coverage": 0.970703125,
+                "mean_size": 1.0490345528455285,
+                "empty": 0
+              }
+            }
+          },
+          "AIA": {
+            "raw": {
+              "brier": 0.04513515801048154,
+              "log_loss": 0.22414243733071068
+            },
+            "calibrated": {
+              "brier": 0.04513515801048154,
+              "log_loss": 0.22414243733071068
+            },
+            "raw_AP": 0.05172350211576644,
+            "raw_AUROC": 0.5127630386760528,
+            "sets": {
+              "pooled_0.1": {
+                "coverage": 0.9539295392953929,
+                "positive_coverage": 0.0,
+                "negative_coverage": 1.0,
+                "mean_size": 1.0,
+                "empty": 0
+              },
+              "pooled_0.05": {
+                "coverage": 0.9539295392953929,
+                "positive_coverage": 0.0,
+                "negative_coverage": 1.0,
+                "mean_size": 1.0,
+                "empty": 0
+              },
+              "class_conditional_0.1": {
+                "coverage": 0.9622289972899729,
+                "positive_coverage": 0.18198529411764705,
+                "negative_coverage": 0.9999112215909091,
+                "mean_size": 1.1541327913279134,
+                "empty": 0
+              },
+              "class_conditional_0.05": {
+                "coverage": 0.9728997289972899,
+                "positive_coverage": 0.4117647058823529,
+                "negative_coverage": 1.0,
+                "mean_size": 1.3958333333333333,
+                "empty": 0
+              }
+            }
+          },
+          "Fusion": {
+            "raw": {
+              "brier": 0.04117594976639584,
+              "log_loss": 0.18073031040709844
+            },
+            "calibrated": {
+              "brier": 0.040466491002849894,
+              "log_loss": 0.26045382405479417
+            },
+            "raw_AP": 0.2468514589706763,
+            "raw_AUROC": 0.7627383961397058,
+            "sets": {
+              "pooled_0.1": {
+                "coverage": 0.9352134146341463,
+                "positive_coverage": 0.0,
+                "negative_coverage": 0.9803799715909091,
+                "mean_size": 0.9698509485094851,
+                "empty": 356
+              },
+              "pooled_0.05": {
+                "coverage": 0.9480860433604336,
+                "positive_coverage": 0.02022058823529412,
+                "negative_coverage": 0.9928977272727273,
+                "mean_size": 0.9878048780487805,
+                "empty": 144
+              },
+              "class_conditional_0.1": {
+                "coverage": 0.9404640921409214,
+                "positive_coverage": 0.3290441176470588,
+                "negative_coverage": 0.9699928977272727,
+                "mean_size": 1.0051659891598916,
+                "empty": 0
+              },
+              "class_conditional_0.05": {
+                "coverage": 0.9538448509485095,
+                "positive_coverage": 0.35294117647058826,
+                "negative_coverage": 0.9828657670454546,
+                "mean_size": 1.0328590785907859,
+                "empty": 0
+              }
+            }
+          }
+        },
+        "fusion_minus_SHARP": {
+          "brier": 0.000986490915078553,
+          "region_percentile95": [
+            9.955841024079196e-05,
+            0.002104045239923036
+          ]
+        },
+        "fusion_minus_AIA": {
+          "brier": -0.004668667007631644,
+          "region_percentile95": [
+            -0.013959964248589926,
+            0.0012086269250274975
+          ]
+        }
+      }
+    },
+    "table_sha256": "c17a3b471730699f4f1ca71bbdeadc3c1cffe14e1dae2b97cee728f8488706a0"
+  }
+}

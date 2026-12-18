@@ -1,0 +1,69 @@
+{
+  "method": "Frozen V2 models, mean of seed probabilities before calibration",
+  "seeds": [
+    17,
+    29,
+    43
+  ],
+  "binding": {
+    "script": "aaef4af0b971c65e190e6f2bc3b467ea8ddc761cf7647afcd67bd11fa392b37a",
+    "ledger": "33f9e399e5a6a03cc31801d68efc918946da82da65133b43967fb7aae1f64252",
+    "replay": "465ba40a23346e31e2b1574fc0fe27cbab2df0768d32cd577bfeb6661f9d577f",
+    "manifest": {
+      "3": "024f5fef93970188915a09e494e7d2b3b4aa8b82884694fac0ac50577982e9d6",
+      "24": "e5489f3148fd99ff696c583034da3b755ea226808f22658f435473fcc61dd8f7"
+    },
+    "canary_max_absolute_error": {
+      "3h_seed17": 0.0,
+      "3h_seed29": 0.0,
+      "3h_seed43": 0.0,
+      "24h_seed17": 0.0,
+      "24h_seed29": 0.0,
+      "24h_seed43": 0.0
+    }
+  },
+  "tables": {
+    "3": {
+      "cases": 78953,
+      "roles": {
+        "retrospective_cycle25": 44735,
+        "policy_validation": 13485,
+        "supplementary_2026": 12097,
+        "conformal_calibration": 4732,
+        "probability_calibration": 3904
+      },
+      "sha256": "6141158e6c2838c9e0c2445d99dee9a42415fae0b3a6dcc279f4bf5d87d18925"
+    },
+    "24": {
+      "cases": 74177,
+      "roles": {
+        "retrospective_cycle25": 41101,
+        "policy_validation": 13320,
+        "supplementary_2026": 11808,
+        "conformal_calibration": 4531,
+        "probability_calibration": 3417
+      },
+      "sha256": "14f4d277cfddd5653c6c07d2b2823807194c44b33cec621dcc6ce639c5c3a03c"
+    }
+  },
+  "later_sharp_input_checks": {
+    "primary_cycle25": {
+      "rows": 45403,
+      "array_sha256": "21746e63ced9ae290d3332c6219502f42a4ff5f39a38fb5c485d682c075b54e2",
+      "index_sha256": "69aa3296579152cf6abefe5ed8109030665333f205364b5ce370a63c31c93e43",
+      "matched": {
+        "3": 45403,
+        "24": 45403
+      }
+    },
+    "supplementary_2026": {
+      "rows": 12159,
+      "array_sha256": "d4c930a7019514dd0dad6636feb4886bdd3882411fef93f5ee44f1d23b6bc564",
+      "index_sha256": "1b6fe42109d8c0a472d3e77d4de84137eb83afec44facd1964b8c338febe145a",
+      "matched": {
+        "3": 12159,
+        "24": 12159
+      }
+    }
+  }
+}
