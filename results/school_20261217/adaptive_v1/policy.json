@@ -1,0 +1,104 @@
+{
+  "3": {
+    "stability": [
+      {
+        "interval": [
+          0.0,
+          0.024963478516633508
+        ],
+        "positive_regions": 1,
+        "zero_fraction": 0.366
+      },
+      {
+        "interval": [
+          0.0,
+          0.0012950769261381831
+        ],
+        "positive_regions": 0,
+        "zero_fraction": 0.4345
+      },
+      {
+        "interval": [
+          0.0,
+          0.4158848529241209
+        ],
+        "positive_regions": 2,
+        "zero_fraction": 0.203
+      },
+      {
+        "interval": [
+          0.0,
+          0.22898363169275235
+        ],
+        "positive_regions": 9,
+        "zero_fraction": 0.8385
+      }
+    ],
+    "quality": {
+      "edge": 0.013324737548828125,
+      "contrast": 0.06241129338128132
+    },
+    "alarms": {
+      "SHARP_cal": 0.007825975471738314,
+      "AIA_cal": 0.002980006572803709,
+      "Fusion_cal": 0.006416928776414845,
+      "fixed": 0.007825975471738314,
+      "adaptive": 0.007825975471738314,
+      "strict": 0.007825975471738314,
+      "sensitivity": 0.007825975471738314,
+      "checked_equal": 0.006416928776414845,
+      "warn_equal": 0.006416928776414845
+    }
+  },
+  "24": {
+    "stability": [
+      {
+        "interval": [
+          0.0,
+          0.1566445718246319
+        ],
+        "positive_regions": 1,
+        "zero_fraction": 0.6685
+      },
+      {
+        "interval": [
+          0.0,
+          0.11005513404609502
+        ],
+        "positive_regions": 2,
+        "zero_fraction": 0.573
+      },
+      {
+        "interval": [
+          0.0,
+          0.7371054983996931
+        ],
+        "positive_regions": 6,
+        "zero_fraction": 0.5615
+      },
+      {
+        "interval": [
+          0.0,
+          0.23735276015851092
+        ],
+        "positive_regions": 10,
+        "zero_fraction": 0.8095
+      }
+    ],
+    "quality": {
+      "edge": 0.013324737548828125,
+      "contrast": 0.06234241558041042
+    },
+    "alarms": {
+      "SHARP_cal": 0.0592796706827781,
+      "AIA_cal": 0.01458578505753784,
+      "Fusion_cal": 0.02907570584109211,
+      "fixed": 0.0592796706827781,
+      "adaptive": 0.0592796706827781,
+      "strict": 0.0592796706827781,
+      "sensitivity": 0.0592796706827781,
+      "checked_equal": 0.02907570584109211,
+      "warn_equal": 0.02907570584109211
+    }
+  }
+}

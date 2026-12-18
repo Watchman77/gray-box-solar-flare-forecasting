@@ -1,0 +1,160 @@
+{
+  "3": {
+    "min_lead_if_utc": 2123.0,
+    "blocked_by_role": {
+      "conformal_calibration": 63,
+      "policy_validation": 240,
+      "probability_calibration": 18,
+      "retrospective_cycle25": 263,
+      "supplementary_2026": 0
+    },
+    "order_issues": 1,
+    "clean_settings": {
+      "gap": 0.0018722495341230731,
+      "sd": 0.0007623443693959782,
+      "constant": 0.0,
+      "weights": [
+        0.007710522345173702,
+        0.000124371819536825,
+        0.026788942266520333,
+        0.0
+      ],
+      "groups": [
+        [
+          6009,
+          2
+        ],
+        [
+          614,
+          0
+        ],
+        [
+          614,
+          2
+        ],
+        [
+          6008,
+          42
+        ]
+      ]
+    },
+    "eligible": 13245,
+    "results": {
+      "cycle25": {
+        "issued": 44735,
+        "withheld_positive": 0,
+        "tp": 268,
+        "fp": 6980,
+        "fn": 73,
+        "tn": 37414,
+        "recall_all": 0.7859237536656891,
+        "recall_issued": 0.7859237536656891,
+        "precision": 0.0369757174392936,
+        "brier_issued": 0.007369424676677913,
+        "AP": 0.10116476911292742,
+        "delta": -4.7360229773895495e-06,
+        "interval": [
+          -8.460927597049638e-06,
+          -8.066720647283998e-07
+        ]
+      },
+      "supplementary_2026": {
+        "issued": 12097,
+        "withheld_positive": 0,
+        "tp": 76,
+        "fp": 896,
+        "fn": 70,
+        "tn": 11055,
+        "recall_all": 0.5205479452054794,
+        "recall_issued": 0.5205479452054794,
+        "precision": 0.07818930041152264,
+        "brier_issued": 0.011417910306611686,
+        "AP": 0.12586972369607494,
+        "delta": 5.613956452548188e-06,
+        "interval": [
+          -9.048573348923028e-06,
+          2.2522070861481307e-05
+        ]
+      }
+    }
+  },
+  "24": {
+    "min_lead_if_utc": 2123.0,
+    "blocked_by_role": {
+      "conformal_calibration": 62,
+      "policy_validation": 240,
+      "probability_calibration": 18,
+      "retrospective_cycle25": 244,
+      "supplementary_2026": 0
+    },
+    "order_issues": 1,
+    "clean_settings": {
+      "gap": 0.010403906921674142,
+      "sd": 0.005282830690524829,
+      "constant": 0.0,
+      "weights": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "groups": [
+        [
+          5484,
+          7
+        ],
+        [
+          1057,
+          5
+        ],
+        [
+          1057,
+          31
+        ],
+        [
+          5482,
+          120
+        ]
+      ]
+    },
+    "eligible": 13080,
+    "results": {
+      "cycle25": {
+        "issued": 41101,
+        "withheld_positive": 0,
+        "tp": 1288,
+        "fp": 5121,
+        "fn": 537,
+        "tn": 34155,
+        "recall_all": 0.7057534246575342,
+        "recall_issued": 0.7057534246575342,
+        "precision": 0.20096738960836324,
+        "brier_issued": 0.03666684888853451,
+        "AP": 0.3030422610136382,
+        "delta": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "supplementary_2026": {
+        "issued": 11808,
+        "withheld_positive": 0,
+        "tp": 206,
+        "fp": 688,
+        "fn": 338,
+        "tn": 10576,
+        "recall_all": 0.3786764705882353,
+        "recall_issued": 0.3786764705882353,
+        "precision": 0.23042505592841164,
+        "brier_issued": 0.03948000008777134,
+        "AP": 0.2652104917418178,
+        "delta": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ]
+      }
+    }
+  }
+}

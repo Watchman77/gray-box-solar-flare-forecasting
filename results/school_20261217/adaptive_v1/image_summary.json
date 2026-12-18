@@ -1,0 +1,28 @@
+{
+  "channels": {
+    "n": 24285,
+    "flat": 0,
+    "out_of_range": 0,
+    "late_or_early": 0,
+    "max_offset": 1.0,
+    "min_signed_offset": -1.0,
+    "max_signed_offset": -1.0,
+    "median_edge": 0.004024505615234375,
+    "median_contrast": 0.11234272064296949,
+    "repeated_pixels": 0,
+    "invalid": 0
+  },
+  "single": {
+    "n": 67872,
+    "flat": 0,
+    "out_of_range": 0,
+    "late_or_early": 295,
+    "max_offset": 3600.0,
+    "min_signed_offset": -3600.0,
+    "max_signed_offset": 3600.0,
+    "median_edge": 7.62939453125e-06,
+    "median_contrast": 0.10562390528132679,
+    "repeated_pixels": 0,
+    "invalid": 295
+  }
+}

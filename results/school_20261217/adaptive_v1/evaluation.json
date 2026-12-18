@@ -1,0 +1,2242 @@
+{
+  "3": {
+    "cycle25": {
+      "n": 44735,
+      "positives": 341,
+      "regions": 985,
+      "positive_outside": 0,
+      "flagged": 650,
+      "inconsistent": 2247,
+      "mean_weight": 0.016020053633354597,
+      "stats": {
+        "SHARP_cal": {
+          "issued": 44735,
+          "withheld_positive": 0,
+          "tp": 268,
+          "fp": 6995,
+          "fn": 73,
+          "tn": 37399,
+          "recall_all": 0.7859237536656891,
+          "recall_issued": 0.7859237536656891,
+          "precision": 0.036899352884483,
+          "brier_issued": 0.007374160699655302,
+          "AP": 0.10109424995882395,
+          "delta": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "AIA_cal": {
+          "issued": 44735,
+          "withheld_positive": 0,
+          "tp": 203,
+          "fp": 13602,
+          "fn": 138,
+          "tn": 30792,
+          "recall_all": 0.5953079178885631,
+          "recall_issued": 0.5953079178885631,
+          "precision": 0.014704817095255342,
+          "brier_issued": 0.007551386419859678,
+          "AP": 0.018195120271067074,
+          "delta": 0.00017722572020437632,
+          "interval": [
+            -0.0001259809455165499,
+            0.0005159520811289506
+          ]
+        },
+        "Fusion_cal": {
+          "issued": 44735,
+          "withheld_positive": 0,
+          "tp": 223,
+          "fp": 5371,
+          "fn": 118,
+          "tn": 39023,
+          "recall_all": 0.6539589442815249,
+          "recall_issued": 0.6539589442815249,
+          "precision": 0.03986414015016089,
+          "brier_issued": 0.007758575595631116,
+          "AP": 0.0966526919236215,
+          "delta": 0.00038441489597581364,
+          "interval": [
+            0.0001443436960848833,
+            0.0006345206996788867
+          ]
+        },
+        "fixed": {
+          "issued": 44735,
+          "withheld_positive": 0,
+          "tp": 268,
+          "fp": 6995,
+          "fn": 73,
+          "tn": 37399,
+          "recall_all": 0.7859237536656891,
+          "recall_issued": 0.7859237536656891,
+          "precision": 0.036899352884483,
+          "brier_issued": 0.007374160699655302,
+          "AP": 0.10109424995882395,
+          "delta": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "adaptive": {
+          "issued": 44735,
+          "withheld_positive": 0,
+          "tp": 267,
+          "fp": 6911,
+          "fn": 74,
+          "tn": 37483,
+          "recall_all": 0.782991202346041,
+          "recall_issued": 0.782991202346041,
+          "precision": 0.03719699080523823,
+          "brier_issued": 0.007354437694582534,
+          "AP": 0.09745450715668998,
+          "delta": -1.972300507276763e-05,
+          "interval": [
+            -3.7889628632888355e-05,
+            -6.224134126845313e-08
+          ]
+        },
+        "strict": {
+          "issued": 44735,
+          "withheld_positive": 0,
+          "tp": 267,
+          "fp": 6911,
+          "fn": 74,
+          "tn": 37483,
+          "recall_all": 0.782991202346041,
+          "recall_issued": 0.782991202346041,
+          "precision": 0.03719699080523823,
+          "brier_issued": 0.007354837594890709,
+          "AP": 0.09741493042742495,
+          "delta": -1.9323104764592232e-05,
+          "interval": [
+            -3.719290564093046e-05,
+            6.14440278054868e-08
+          ]
+        },
+        "sensitivity": {
+          "issued": 44735,
+          "withheld_positive": 0,
+          "tp": 267,
+          "fp": 6913,
+          "fn": 74,
+          "tn": 37481,
+          "recall_all": 0.782991202346041,
+          "recall_issued": 0.782991202346041,
+          "precision": 0.03718662952646239,
+          "brier_issued": 0.0073562996148235395,
+          "AP": 0.09779565724339559,
+          "delta": -1.78610848317621e-05,
+          "interval": [
+            -3.4863869895796165e-05,
+            7.632893718383422e-07
+          ]
+        },
+        "checked_equal": {
+          "issued": 44735,
+          "withheld_positive": 0,
+          "tp": 224,
+          "fp": 5389,
+          "fn": 117,
+          "tn": 39005,
+          "recall_all": 0.656891495601173,
+          "recall_issued": 0.656891495601173,
+          "precision": 0.039907357919116336,
+          "brier_issued": 0.0077551990270687725,
+          "AP": 0.09679665539640314,
+          "delta": 0.0003810383274134704,
+          "interval": [
+            0.00014216917035815297,
+            0.0006309312233295621
+          ]
+        },
+        "warn_equal": {
+          "issued": 44735,
+          "withheld_positive": 0,
+          "tp": 229,
+          "fp": 5531,
+          "fn": 112,
+          "tn": 38863,
+          "recall_all": 0.6715542521994134,
+          "recall_issued": 0.6715542521994134,
+          "precision": 0.03975694444444444,
+          "brier_issued": 0.007714300123647977,
+          "AP": 0.09820533030153791,
+          "delta": 0.0003401394239926749,
+          "interval": [
+            0.00012036393625590123,
+            0.0005607657813700729
+          ]
+        }
+      },
+      "quality": {
+        "offset_cases": 263,
+        "future": 0,
+        "reordered": 0,
+        "min_lead_seconds": 2160.0,
+        "fallback_changed": 167,
+        "blocked": 263,
+        "repeat": 0,
+        "warnings": 4952,
+        "edge": 4053,
+        "contrast": 920
+      },
+      "stale": {
+        "tested": 32645,
+        "rejected": 32645
+      }
+    },
+    "through_2024": {
+      "n": 35571,
+      "positives": 291,
+      "regions": 746,
+      "positive_outside": 0,
+      "flagged": 523,
+      "inconsistent": 1020,
+      "mean_weight": 0.012840011545022312,
+      "stats": {
+        "SHARP_cal": {
+          "issued": 35571,
+          "withheld_positive": 0,
+          "tp": 244,
+          "fp": 5565,
+          "fn": 47,
+          "tn": 29715,
+          "recall_all": 0.8384879725085911,
+          "recall_issued": 0.8384879725085911,
+          "precision": 0.04200378722671716,
+          "brier_issued": 0.007749797111937095,
+          "AP": 0.12049880600187413,
+          "delta": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "AIA_cal": {
+          "issued": 35571,
+          "withheld_positive": 0,
+          "tp": 201,
+          "fp": 13195,
+          "fn": 90,
+          "tn": 22085,
+          "recall_all": 0.6907216494845361,
+          "recall_issued": 0.6907216494845361,
+          "precision": 0.015004478948939982,
+          "brier_issued": 0.008092868434024696,
+          "AP": 0.019564592024925866,
+          "delta": 0.0003430713220875997,
+          "interval": [
+            9.16915310406423e-06,
+            0.0007649609361679704
+          ]
+        },
+        "Fusion_cal": {
+          "issued": 35571,
+          "withheld_positive": 0,
+          "tp": 208,
+          "fp": 4541,
+          "fn": 83,
+          "tn": 30739,
+          "recall_all": 0.7147766323024055,
+          "recall_issued": 0.7147766323024055,
+          "precision": 0.043798694461992,
+          "brier_issued": 0.008095904646526462,
+          "AP": 0.1151768645102467,
+          "delta": 0.0003461075345893681,
+          "interval": [
+            9.524449054319791e-05,
+            0.0006126621268065741
+          ]
+        },
+        "fixed": {
+          "issued": 35571,
+          "withheld_positive": 0,
+          "tp": 244,
+          "fp": 5565,
+          "fn": 47,
+          "tn": 29715,
+          "recall_all": 0.8384879725085911,
+          "recall_issued": 0.8384879725085911,
+          "precision": 0.04200378722671716,
+          "brier_issued": 0.007749797111937095,
+          "AP": 0.12049880600187413,
+          "delta": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "adaptive": {
+          "issued": 35571,
+          "withheld_positive": 0,
+          "tp": 243,
+          "fp": 5523,
+          "fn": 48,
+          "tn": 29757,
+          "recall_all": 0.8350515463917526,
+          "recall_issued": 0.8350515463917526,
+          "precision": 0.04214360041623309,
+          "brier_issued": 0.007745999999560124,
+          "AP": 0.11678872286640915,
+          "delta": -3.7971123769722422e-06,
+          "interval": [
+            -2.1518326888342075e-05,
+            1.5984966991527817e-05
+          ]
+        },
+        "strict": {
+          "issued": 35571,
+          "withheld_positive": 0,
+          "tp": 243,
+          "fp": 5523,
+          "fn": 48,
+          "tn": 29757,
+          "recall_all": 0.8350515463917526,
+          "recall_issued": 0.8350515463917526,
+          "precision": 0.04214360041623309,
+          "brier_issued": 0.007746502924422686,
+          "AP": 0.1167262724621126,
+          "delta": -3.294187514409304e-06,
+          "interval": [
+            -2.040548582224418e-05,
+            1.6310600142734612e-05
+          ]
+        },
+        "sensitivity": {
+          "issued": 35571,
+          "withheld_positive": 0,
+          "tp": 243,
+          "fp": 5522,
+          "fn": 48,
+          "tn": 29758,
+          "recall_all": 0.8350515463917526,
+          "recall_issued": 0.8350515463917526,
+          "precision": 0.04215091066782307,
+          "brier_issued": 0.007746461744568928,
+          "AP": 0.1172011162681383,
+          "delta": -3.3353673681672637e-06,
+          "interval": [
+            -2.0434483143574818e-05,
+            1.60254022376608e-05
+          ]
+        },
+        "checked_equal": {
+          "issued": 35571,
+          "withheld_positive": 0,
+          "tp": 209,
+          "fp": 4559,
+          "fn": 82,
+          "tn": 30721,
+          "recall_all": 0.718213058419244,
+          "recall_issued": 0.718213058419244,
+          "precision": 0.04383389261744967,
+          "brier_issued": 0.008091658187482961,
+          "AP": 0.11537785393644348,
+          "delta": 0.0003418610755458657,
+          "interval": [
+            9.103165924507651e-05,
+            0.0006061859240228755
+          ]
+        },
+        "warn_equal": {
+          "issued": 35571,
+          "withheld_positive": 0,
+          "tp": 212,
+          "fp": 4583,
+          "fn": 79,
+          "tn": 30697,
+          "recall_all": 0.7285223367697594,
+          "recall_issued": 0.7285223367697594,
+          "precision": 0.044212721584984356,
+          "brier_issued": 0.008047013668679538,
+          "AP": 0.11750727420644895,
+          "delta": 0.00029721655674244256,
+          "interval": [
+            7.178517708448239e-05,
+            0.0005299963124156745
+          ]
+        }
+      },
+      "quality": {
+        "offset_cases": 263,
+        "future": 0,
+        "reordered": 0,
+        "min_lead_seconds": 2160.0,
+        "fallback_changed": 167,
+        "blocked": 263,
+        "repeat": 0,
+        "warnings": 1946,
+        "edge": 1074,
+        "contrast": 888
+      }
+    },
+    "year_2025": {
+      "n": 9164,
+      "positives": 50,
+      "regions": 240,
+      "positive_outside": 0,
+      "flagged": 127,
+      "inconsistent": 1227,
+      "mean_weight": 0.02836371111088272,
+      "stats": {
+        "SHARP_cal": {
+          "issued": 9164,
+          "withheld_positive": 0,
+          "tp": 24,
+          "fp": 1430,
+          "fn": 26,
+          "tn": 7684,
+          "recall_all": 0.48,
+          "recall_issued": 0.48,
+          "precision": 0.016506189821182942,
+          "brier_issued": 0.005916089680310509,
+          "AP": 0.020773710594952272,
+          "delta": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "AIA_cal": {
+          "issued": 9164,
+          "withheld_positive": 0,
+          "tp": 2,
+          "fp": 407,
+          "fn": 48,
+          "tn": 8707,
+          "recall_all": 0.04,
+          "recall_issued": 0.04,
+          "precision": 0.004889975550122249,
+          "brier_issued": 0.00544956879372875,
+          "AP": 0.0155061284648467,
+          "delta": -0.0004665208865817582,
+          "interval": [
+            -0.0009328108089814641,
+            -4.3681400469301876e-05
+          ]
+        },
+        "Fusion_cal": {
+          "issued": 9164,
+          "withheld_positive": 0,
+          "tp": 15,
+          "fp": 830,
+          "fn": 35,
+          "tn": 8284,
+          "recall_all": 0.3,
+          "recall_issued": 0.3,
+          "precision": 0.01775147928994083,
+          "brier_issued": 0.0064491985038154865,
+          "AP": 0.019695071906891473,
+          "delta": 0.0005331088235049773,
+          "interval": [
+            1.019869768946528e-05,
+            0.001179319035297214
+          ]
+        },
+        "fixed": {
+          "issued": 9164,
+          "withheld_positive": 0,
+          "tp": 24,
+          "fp": 1430,
+          "fn": 26,
+          "tn": 7684,
+          "recall_all": 0.48,
+          "recall_issued": 0.48,
+          "precision": 0.016506189821182942,
+          "brier_issued": 0.005916089680310509,
+          "AP": 0.020773710594952272,
+          "delta": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "adaptive": {
+          "issued": 9164,
+          "withheld_positive": 0,
+          "tp": 24,
+          "fp": 1388,
+          "fn": 26,
+          "tn": 7726,
+          "recall_all": 0.48,
+          "recall_issued": 0.48,
+          "precision": 0.0169971671388102,
+          "brier_issued": 0.00583454869956313,
+          "AP": 0.02009602728866709,
+          "delta": -8.15409807473789e-05,
+          "interval": [
+            -0.0001397341771221181,
+            -3.15461372941279e-05
+          ]
+        },
+        "strict": {
+          "issued": 9164,
+          "withheld_positive": 0,
+          "tp": 24,
+          "fp": 1388,
+          "fn": 26,
+          "tn": 7726,
+          "recall_all": 0.48,
+          "recall_issued": 0.48,
+          "precision": 0.0169971671388102,
+          "brier_issued": 0.00583454869956313,
+          "AP": 0.02009602728866709,
+          "delta": -8.15409807473789e-05,
+          "interval": [
+            -0.0001397341771221181,
+            -3.15461372941279e-05
+          ]
+        },
+        "sensitivity": {
+          "issued": 9164,
+          "withheld_positive": 0,
+          "tp": 24,
+          "fp": 1391,
+          "fn": 26,
+          "tn": 7723,
+          "recall_all": 0.48,
+          "recall_issued": 0.48,
+          "precision": 0.01696113074204947,
+          "brier_issued": 0.005841845542674563,
+          "AP": 0.020184594470524696,
+          "delta": -7.424413763594498e-05,
+          "interval": [
+            -0.00013126605371708877,
+            -2.8386642042930966e-05
+          ]
+        },
+        "checked_equal": {
+          "issued": 9164,
+          "withheld_positive": 0,
+          "tp": 15,
+          "fp": 830,
+          "fn": 35,
+          "tn": 8284,
+          "recall_all": 0.3,
+          "recall_issued": 0.3,
+          "precision": 0.01775147928994083,
+          "brier_issued": 0.0064491985038154865,
+          "AP": 0.019695071906891473,
+          "delta": 0.0005331088235049773,
+          "interval": [
+            1.019869768946528e-05,
+            0.001179319035297214
+          ]
+        },
+        "warn_equal": {
+          "issued": 9164,
+          "withheld_positive": 0,
+          "tp": 17,
+          "fp": 948,
+          "fn": 33,
+          "tn": 8166,
+          "recall_all": 0.34,
+          "recall_issued": 0.34,
+          "precision": 0.017616580310880828,
+          "brier_issued": 0.006422838588257571,
+          "AP": 0.017572021947430076,
+          "delta": 0.0005067489079470628,
+          "interval": [
+            3.0262581153500993e-05,
+            0.0011262188414792097
+          ]
+        }
+      },
+      "quality": {
+        "offset_cases": 0,
+        "future": 0,
+        "reordered": 0,
+        "min_lead_seconds": 5761.0,
+        "fallback_changed": 0,
+        "blocked": 0,
+        "repeat": 0,
+        "warnings": 3006,
+        "edge": 2979,
+        "contrast": 32
+      }
+    },
+    "supplementary_2026": {
+      "n": 12097,
+      "positives": 146,
+      "regions": 128,
+      "positive_outside": 3,
+      "flagged": 337,
+      "inconsistent": 756,
+      "mean_weight": 0.023715738273940697,
+      "stats": {
+        "SHARP_cal": {
+          "issued": 12097,
+          "withheld_positive": 0,
+          "tp": 77,
+          "fp": 903,
+          "fn": 69,
+          "tn": 11048,
+          "recall_all": 0.5273972602739726,
+          "recall_issued": 0.5273972602739726,
+          "precision": 0.07857142857142857,
+          "brier_issued": 0.011412296350159135,
+          "AP": 0.12539758323140393,
+          "delta": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "AIA_cal": {
+          "issued": 12097,
+          "withheld_positive": 0,
+          "tp": 11,
+          "fp": 100,
+          "fn": 135,
+          "tn": 11851,
+          "recall_all": 0.07534246575342465,
+          "recall_issued": 0.07534246575342465,
+          "precision": 0.0990990990990991,
+          "brier_issued": 0.012040512249088774,
+          "AP": 0.05798445675993751,
+          "delta": 0.0006282158989296412,
+          "interval": [
+            -5.6758173336294056e-05,
+            0.0014768235019658792
+          ]
+        },
+        "Fusion_cal": {
+          "issued": 12097,
+          "withheld_positive": 0,
+          "tp": 53,
+          "fp": 412,
+          "fn": 93,
+          "tn": 11539,
+          "recall_all": 0.363013698630137,
+          "recall_issued": 0.363013698630137,
+          "precision": 0.11397849462365592,
+          "brier_issued": 0.011471327102889766,
+          "AP": 0.1283582825907485,
+          "delta": 5.9030752730632954e-05,
+          "interval": [
+            -8.392549630585743e-05,
+            0.00023803178708564727
+          ]
+        },
+        "fixed": {
+          "issued": 12097,
+          "withheld_positive": 0,
+          "tp": 77,
+          "fp": 903,
+          "fn": 69,
+          "tn": 11048,
+          "recall_all": 0.5273972602739726,
+          "recall_issued": 0.5273972602739726,
+          "precision": 0.07857142857142857,
+          "brier_issued": 0.011412296350159135,
+          "AP": 0.12539758323140393,
+          "delta": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "adaptive": {
+          "issued": 12097,
+          "withheld_positive": 0,
+          "tp": 75,
+          "fp": 846,
+          "fn": 71,
+          "tn": 11105,
+          "recall_all": 0.5136986301369864,
+          "recall_issued": 0.5136986301369864,
+          "precision": 0.08143322475570032,
+          "brier_issued": 0.011443857024256284,
+          "AP": 0.1274880141091395,
+          "delta": 3.156067409714881e-05,
+          "interval": [
+            -3.90878121996739e-05,
+            0.00011558168911673072
+          ]
+        },
+        "strict": {
+          "issued": 12097,
+          "withheld_positive": 0,
+          "tp": 75,
+          "fp": 846,
+          "fn": 71,
+          "tn": 11105,
+          "recall_all": 0.5136986301369864,
+          "recall_issued": 0.5136986301369864,
+          "precision": 0.08143322475570032,
+          "brier_issued": 0.011443857024256284,
+          "AP": 0.1274880141091395,
+          "delta": 3.156067409714881e-05,
+          "interval": [
+            -3.90878121996739e-05,
+            0.00011558168911673072
+          ]
+        },
+        "sensitivity": {
+          "issued": 12097,
+          "withheld_positive": 0,
+          "tp": 75,
+          "fp": 862,
+          "fn": 71,
+          "tn": 11089,
+          "recall_all": 0.5136986301369864,
+          "recall_issued": 0.5136986301369864,
+          "precision": 0.08004268943436499,
+          "brier_issued": 0.011442663859714488,
+          "AP": 0.11796472019472784,
+          "delta": 3.0367509555352213e-05,
+          "interval": [
+            -1.763067112657639e-05,
+            9.196016708486673e-05
+          ]
+        },
+        "checked_equal": {
+          "issued": 12097,
+          "withheld_positive": 0,
+          "tp": 53,
+          "fp": 412,
+          "fn": 93,
+          "tn": 11539,
+          "recall_all": 0.363013698630137,
+          "recall_issued": 0.363013698630137,
+          "precision": 0.11397849462365592,
+          "brier_issued": 0.011471327102889766,
+          "AP": 0.1283582825907485,
+          "delta": 5.9030752730632954e-05,
+          "interval": [
+            -8.392549630585743e-05,
+            0.00023803178708564727
+          ]
+        },
+        "warn_equal": {
+          "issued": 12097,
+          "withheld_positive": 0,
+          "tp": 59,
+          "fp": 565,
+          "fn": 87,
+          "tn": 11386,
+          "recall_all": 0.4041095890410959,
+          "recall_issued": 0.4041095890410959,
+          "precision": 0.09455128205128205,
+          "brier_issued": 0.01142524570703813,
+          "AP": 0.11797164613540954,
+          "delta": 1.2949356878996831e-05,
+          "interval": [
+            -9.80267478451052e-05,
+            0.00011630757634225762
+          ]
+        }
+      },
+      "quality": {
+        "offset_cases": 0,
+        "future": 0,
+        "reordered": 0,
+        "min_lead_seconds": 5761.0,
+        "fallback_changed": 0,
+        "blocked": 0,
+        "repeat": 0,
+        "warnings": 2473,
+        "edge": 2444,
+        "contrast": 44
+      },
+      "stale": {
+        "tested": 10449,
+        "rejected": 10449
+      }
+    },
+    "early_2026": {
+      "n": 1940,
+      "positives": 41,
+      "regions": 48,
+      "positive_outside": 0,
+      "flagged": 23,
+      "inconsistent": 172,
+      "mean_weight": 0.02568692769780417,
+      "stats": {
+        "SHARP_cal": {
+          "issued": 1940,
+          "withheld_positive": 0,
+          "tp": 37,
+          "fp": 183,
+          "fn": 4,
+          "tn": 1716,
+          "recall_all": 0.9024390243902439,
+          "recall_issued": 0.9024390243902439,
+          "precision": 0.16818181818181818,
+          "brier_issued": 0.019350036896239396,
+          "AP": 0.23797894157107335,
+          "delta": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "AIA_cal": {
+          "issued": 1940,
+          "withheld_positive": 0,
+          "tp": 6,
+          "fp": 41,
+          "fn": 35,
+          "tn": 1858,
+          "recall_all": 0.14634146341463414,
+          "recall_issued": 0.14634146341463414,
+          "precision": 0.1276595744680851,
+          "brier_issued": 0.021074358056725594,
+          "AP": 0.10175164792736172,
+          "delta": 0.0017243211604861942,
+          "interval": [
+            -0.0008711840324157738,
+            0.006279207715395718
+          ]
+        },
+        "Fusion_cal": {
+          "issued": 1940,
+          "withheld_positive": 0,
+          "tp": 21,
+          "fp": 108,
+          "fn": 20,
+          "tn": 1791,
+          "recall_all": 0.5121951219512195,
+          "recall_issued": 0.5121951219512195,
+          "precision": 0.16279069767441862,
+          "brier_issued": 0.019755019620509573,
+          "AP": 0.2433666385008876,
+          "delta": 0.0004049827242701795,
+          "interval": [
+            -0.00017947384086956447,
+            0.0013083062762805555
+          ]
+        },
+        "fixed": {
+          "issued": 1940,
+          "withheld_positive": 0,
+          "tp": 37,
+          "fp": 183,
+          "fn": 4,
+          "tn": 1716,
+          "recall_all": 0.9024390243902439,
+          "recall_issued": 0.9024390243902439,
+          "precision": 0.16818181818181818,
+          "brier_issued": 0.019350036896239396,
+          "AP": 0.23797894157107335,
+          "delta": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "adaptive": {
+          "issued": 1940,
+          "withheld_positive": 0,
+          "tp": 37,
+          "fp": 177,
+          "fn": 4,
+          "tn": 1722,
+          "recall_all": 0.9024390243902439,
+          "recall_issued": 0.9024390243902439,
+          "precision": 0.17289719626168223,
+          "brier_issued": 0.01943804233362747,
+          "AP": 0.24164134338617524,
+          "delta": 8.800543738807248e-05,
+          "interval": [
+            -0.0002324724241831568,
+            0.0005288791286455638
+          ]
+        },
+        "strict": {
+          "issued": 1940,
+          "withheld_positive": 0,
+          "tp": 37,
+          "fp": 177,
+          "fn": 4,
+          "tn": 1722,
+          "recall_all": 0.9024390243902439,
+          "recall_issued": 0.9024390243902439,
+          "precision": 0.17289719626168223,
+          "brier_issued": 0.01943804233362747,
+          "AP": 0.24164134338617524,
+          "delta": 8.800543738807248e-05,
+          "interval": [
+            -0.0002324724241831568,
+            0.0005288791286455638
+          ]
+        },
+        "sensitivity": {
+          "issued": 1940,
+          "withheld_positive": 0,
+          "tp": 37,
+          "fp": 182,
+          "fn": 4,
+          "tn": 1717,
+          "recall_all": 0.9024390243902439,
+          "recall_issued": 0.9024390243902439,
+          "precision": 0.1689497716894977,
+          "brier_issued": 0.019448459885536715,
+          "AP": 0.21145086392343276,
+          "delta": 9.84229892973179e-05,
+          "interval": [
+            -2.9737325095630693e-05,
+            0.0003350752791631127
+          ]
+        },
+        "checked_equal": {
+          "issued": 1940,
+          "withheld_positive": 0,
+          "tp": 21,
+          "fp": 108,
+          "fn": 20,
+          "tn": 1791,
+          "recall_all": 0.5121951219512195,
+          "recall_issued": 0.5121951219512195,
+          "precision": 0.16279069767441862,
+          "brier_issued": 0.019755019620509573,
+          "AP": 0.2433666385008876,
+          "delta": 0.0004049827242701795,
+          "interval": [
+            -0.00017947384086956447,
+            0.0013083062762805555
+          ]
+        },
+        "warn_equal": {
+          "issued": 1940,
+          "withheld_positive": 0,
+          "tp": 27,
+          "fp": 174,
+          "fn": 14,
+          "tn": 1725,
+          "recall_all": 0.6585365853658537,
+          "recall_issued": 0.6585365853658537,
+          "precision": 0.13432835820895522,
+          "brier_issued": 0.01937423994032796,
+          "AP": 0.23988995345134126,
+          "delta": 2.4203044088561203e-05,
+          "interval": [
+            -1.5326964951849594e-05,
+            9.414604932753625e-05
+          ]
+        }
+      },
+      "quality": {
+        "offset_cases": 0,
+        "future": 0,
+        "reordered": 0,
+        "min_lead_seconds": 5761.0,
+        "fallback_changed": 0,
+        "blocked": 0,
+        "repeat": 0,
+        "warnings": 859,
+        "edge": 848,
+        "contrast": 15
+      }
+    },
+    "april_onward_2026": {
+      "n": 10157,
+      "positives": 105,
+      "regions": 83,
+      "positive_outside": 3,
+      "flagged": 314,
+      "inconsistent": 584,
+      "mean_weight": 0.02333923857104663,
+      "stats": {
+        "SHARP_cal": {
+          "issued": 10157,
+          "withheld_positive": 0,
+          "tp": 40,
+          "fp": 720,
+          "fn": 65,
+          "tn": 9332,
+          "recall_all": 0.38095238095238093,
+          "recall_issued": 0.38095238095238093,
+          "precision": 0.05263157894736842,
+          "brier_issued": 0.009896177746300151,
+          "AP": 0.09260645468013234,
+          "delta": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "AIA_cal": {
+          "issued": 10157,
+          "withheld_positive": 0,
+          "tp": 5,
+          "fp": 59,
+          "fn": 100,
+          "tn": 9993,
+          "recall_all": 0.047619047619047616,
+          "recall_issued": 0.047619047619047616,
+          "precision": 0.078125,
+          "brier_issued": 0.010315036137361355,
+          "AP": 0.048359909776429295,
+          "delta": 0.00041885839106120423,
+          "interval": [
+            -6.535420502571373e-05,
+            0.001097042812430379
+          ]
+        },
+        "Fusion_cal": {
+          "issued": 10157,
+          "withheld_positive": 0,
+          "tp": 32,
+          "fp": 304,
+          "fn": 73,
+          "tn": 9748,
+          "recall_all": 0.3047619047619048,
+          "recall_issued": 0.3047619047619048,
+          "precision": 0.09523809523809523,
+          "brier_issued": 0.009889131229680903,
+          "AP": 0.09438096757528718,
+          "delta": -7.046516619245973e-06,
+          "interval": [
+            -0.00013881383270070914,
+            0.00010288665217165131
+          ]
+        },
+        "fixed": {
+          "issued": 10157,
+          "withheld_positive": 0,
+          "tp": 40,
+          "fp": 720,
+          "fn": 65,
+          "tn": 9332,
+          "recall_all": 0.38095238095238093,
+          "recall_issued": 0.38095238095238093,
+          "precision": 0.05263157894736842,
+          "brier_issued": 0.009896177746300151,
+          "AP": 0.09260645468013234,
+          "delta": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "adaptive": {
+          "issued": 10157,
+          "withheld_positive": 0,
+          "tp": 38,
+          "fp": 669,
+          "fn": 67,
+          "tn": 9383,
+          "recall_all": 0.3619047619047619,
+          "recall_issued": 0.3619047619047619,
+          "precision": 0.05374823196605375,
+          "brier_issued": 0.00991695739836477,
+          "AP": 0.09349142684514972,
+          "delta": 2.0779652064620325e-05,
+          "interval": [
+            -2.9404401669116166e-05,
+            9.103358740139254e-05
+          ]
+        },
+        "strict": {
+          "issued": 10157,
+          "withheld_positive": 0,
+          "tp": 38,
+          "fp": 669,
+          "fn": 67,
+          "tn": 9383,
+          "recall_all": 0.3619047619047619,
+          "recall_issued": 0.3619047619047619,
+          "precision": 0.05374823196605375,
+          "brier_issued": 0.00991695739836477,
+          "AP": 0.09349142684514972,
+          "delta": 2.0779652064620325e-05,
+          "interval": [
+            -2.9404401669116166e-05,
+            9.103358740139254e-05
+          ]
+        },
+        "sensitivity": {
+          "issued": 10157,
+          "withheld_positive": 0,
+          "tp": 38,
+          "fp": 680,
+          "fn": 67,
+          "tn": 9372,
+          "recall_all": 0.3619047619047619,
+          "recall_issued": 0.3619047619047619,
+          "precision": 0.052924791086350974,
+          "brier_issued": 0.009913546572120208,
+          "AP": 0.09490391334537217,
+          "delta": 1.7368825820055043e-05,
+          "interval": [
+            -2.6085836013523896e-05,
+            7.953782944812707e-05
+          ]
+        },
+        "checked_equal": {
+          "issued": 10157,
+          "withheld_positive": 0,
+          "tp": 32,
+          "fp": 304,
+          "fn": 73,
+          "tn": 9748,
+          "recall_all": 0.3047619047619048,
+          "recall_issued": 0.3047619047619048,
+          "precision": 0.09523809523809523,
+          "brier_issued": 0.009889131229680903,
+          "AP": 0.09438096757528718,
+          "delta": -7.046516619245973e-06,
+          "interval": [
+            -0.00013881383270070914,
+            0.00010288665217165131
+          ]
+        },
+        "warn_equal": {
+          "issued": 10157,
+          "withheld_positive": 0,
+          "tp": 32,
+          "fp": 391,
+          "fn": 73,
+          "tn": 9661,
+          "recall_all": 0.3047619047619048,
+          "recall_issued": 0.3047619047619048,
+          "precision": 0.07565011820330969,
+          "brier_issued": 0.009906977634518465,
+          "AP": 0.08316827774927057,
+          "delta": 1.079988821831405e-05,
+          "interval": [
+            -0.00012269503420863555,
+            0.00012759107293189756
+          ]
+        }
+      },
+      "quality": {
+        "offset_cases": 0,
+        "future": 0,
+        "reordered": 0,
+        "min_lead_seconds": 5761.0,
+        "fallback_changed": 0,
+        "blocked": 0,
+        "repeat": 0,
+        "warnings": 1614,
+        "edge": 1596,
+        "contrast": 29
+      }
+    }
+  },
+  "24": {
+    "cycle25": {
+      "n": 41101,
+      "positives": 1825,
+      "regions": 981,
+      "positive_outside": 5,
+      "flagged": 650,
+      "inconsistent": 465,
+      "mean_weight": 0.0,
+      "stats": {
+        "SHARP_cal": {
+          "issued": 41101,
+          "withheld_positive": 0,
+          "tp": 1288,
+          "fp": 5121,
+          "fn": 537,
+          "tn": 34155,
+          "recall_all": 0.7057534246575342,
+          "recall_issued": 0.7057534246575342,
+          "precision": 0.20096738960836324,
+          "brier_issued": 0.03666684888853451,
+          "AP": 0.3030422610136382,
+          "delta": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "AIA_cal": {
+          "issued": 41101,
+          "withheld_positive": 0,
+          "tp": 1190,
+          "fp": 15055,
+          "fn": 635,
+          "tn": 24221,
+          "recall_all": 0.6520547945205479,
+          "recall_issued": 0.6520547945205479,
+          "precision": 0.07325330871037242,
+          "brier_issued": 0.04216795097145239,
+          "AP": 0.08135478995165915,
+          "delta": 0.005501102082917875,
+          "interval": [
+            0.002224216225407317,
+            0.009297324822339229
+          ]
+        },
+        "Fusion_cal": {
+          "issued": 41101,
+          "withheld_positive": 0,
+          "tp": 1183,
+          "fp": 5574,
+          "fn": 642,
+          "tn": 33702,
+          "recall_all": 0.6482191780821918,
+          "recall_issued": 0.6482191780821918,
+          "precision": 0.1750776972029007,
+          "brier_issued": 0.03879467418216792,
+          "AP": 0.2801671762045925,
+          "delta": 0.0021278252936333965,
+          "interval": [
+            0.0009510800547945311,
+            0.0033022389850953546
+          ]
+        },
+        "fixed": {
+          "issued": 41101,
+          "withheld_positive": 0,
+          "tp": 1288,
+          "fp": 5121,
+          "fn": 537,
+          "tn": 34155,
+          "recall_all": 0.7057534246575342,
+          "recall_issued": 0.7057534246575342,
+          "precision": 0.20096738960836324,
+          "brier_issued": 0.03666684888853451,
+          "AP": 0.3030422610136382,
+          "delta": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "adaptive": {
+          "issued": 41101,
+          "withheld_positive": 0,
+          "tp": 1288,
+          "fp": 5121,
+          "fn": 537,
+          "tn": 34155,
+          "recall_all": 0.7057534246575342,
+          "recall_issued": 0.7057534246575342,
+          "precision": 0.20096738960836324,
+          "brier_issued": 0.03666684888853451,
+          "AP": 0.3030422610136382,
+          "delta": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "strict": {
+          "issued": 41101,
+          "withheld_positive": 0,
+          "tp": 1288,
+          "fp": 5121,
+          "fn": 537,
+          "tn": 34155,
+          "recall_all": 0.7057534246575342,
+          "recall_issued": 0.7057534246575342,
+          "precision": 0.20096738960836324,
+          "brier_issued": 0.03666684888853451,
+          "AP": 0.3030422610136382,
+          "delta": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "sensitivity": {
+          "issued": 41101,
+          "withheld_positive": 0,
+          "tp": 1288,
+          "fp": 5121,
+          "fn": 537,
+          "tn": 34155,
+          "recall_all": 0.7057534246575342,
+          "recall_issued": 0.7057534246575342,
+          "precision": 0.20096738960836324,
+          "brier_issued": 0.03666684888853451,
+          "AP": 0.3030422610136382,
+          "delta": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "checked_equal": {
+          "issued": 41101,
+          "withheld_positive": 0,
+          "tp": 1191,
+          "fp": 5584,
+          "fn": 634,
+          "tn": 33692,
+          "recall_all": 0.6526027397260274,
+          "recall_issued": 0.6526027397260274,
+          "precision": 0.17579335793357934,
+          "brier_issued": 0.03876774373659349,
+          "AP": 0.2806614704705758,
+          "delta": 0.0021008948480589714,
+          "interval": [
+            0.0009213282710587942,
+            0.003264721055870522
+          ]
+        },
+        "warn_equal": {
+          "issued": 41101,
+          "withheld_positive": 0,
+          "tp": 1203,
+          "fp": 5653,
+          "fn": 622,
+          "tn": 33623,
+          "recall_all": 0.6591780821917809,
+          "recall_issued": 0.6591780821917809,
+          "precision": 0.17546674445740956,
+          "brier_issued": 0.03854244653742152,
+          "AP": 0.28515767776732587,
+          "delta": 0.0018755976488870026,
+          "interval": [
+            0.0007918823784626484,
+            0.0029724203793401825
+          ]
+        }
+      },
+      "quality": {
+        "offset_cases": 244,
+        "future": 0,
+        "reordered": 0,
+        "min_lead_seconds": 2160.0,
+        "fallback_changed": 0,
+        "blocked": 244,
+        "repeat": 0,
+        "warnings": 4522,
+        "edge": 3705,
+        "contrast": 836
+      },
+      "stale": {
+        "tested": 29116,
+        "rejected": 29116
+      }
+    },
+    "through_2024": {
+      "n": 32466,
+      "positives": 1512,
+      "regions": 742,
+      "positive_outside": 5,
+      "flagged": 519,
+      "inconsistent": 260,
+      "mean_weight": 0.0,
+      "stats": {
+        "SHARP_cal": {
+          "issued": 32466,
+          "withheld_positive": 0,
+          "tp": 1109,
+          "fp": 3995,
+          "fn": 403,
+          "tn": 26959,
+          "recall_all": 0.7334656084656085,
+          "recall_issued": 0.7334656084656085,
+          "precision": 0.21728056426332287,
+          "brier_issued": 0.03673714383713727,
+          "AP": 0.3500306201962336,
+          "delta": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "AIA_cal": {
+          "issued": 32466,
+          "withheld_positive": 0,
+          "tp": 1083,
+          "fp": 12170,
+          "fn": 429,
+          "tn": 18784,
+          "recall_all": 0.7162698412698413,
+          "recall_issued": 0.7162698412698413,
+          "precision": 0.08171734701577002,
+          "brier_issued": 0.04387922697389972,
+          "AP": 0.08922703267690814,
+          "delta": 0.007142083136762447,
+          "interval": [
+            0.003014565213304014,
+            0.011541987133892888
+          ]
+        },
+        "Fusion_cal": {
+          "issued": 32466,
+          "withheld_positive": 0,
+          "tp": 1056,
+          "fp": 4727,
+          "fn": 456,
+          "tn": 26227,
+          "recall_all": 0.6984126984126984,
+          "recall_issued": 0.6984126984126984,
+          "precision": 0.18260418467923223,
+          "brier_issued": 0.038548652029100273,
+          "AP": 0.32696146312387353,
+          "delta": 0.0018115081919629977,
+          "interval": [
+            0.0005691474480664845,
+            0.0030108271177403307
+          ]
+        },
+        "fixed": {
+          "issued": 32466,
+          "withheld_positive": 0,
+          "tp": 1109,
+          "fp": 3995,
+          "fn": 403,
+          "tn": 26959,
+          "recall_all": 0.7334656084656085,
+          "recall_issued": 0.7334656084656085,
+          "precision": 0.21728056426332287,
+          "brier_issued": 0.03673714383713727,
+          "AP": 0.3500306201962336,
+          "delta": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "adaptive": {
+          "issued": 32466,
+          "withheld_positive": 0,
+          "tp": 1109,
+          "fp": 3995,
+          "fn": 403,
+          "tn": 26959,
+          "recall_all": 0.7334656084656085,
+          "recall_issued": 0.7334656084656085,
+          "precision": 0.21728056426332287,
+          "brier_issued": 0.03673714383713727,
+          "AP": 0.3500306201962336,
+          "delta": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "strict": {
+          "issued": 32466,
+          "withheld_positive": 0,
+          "tp": 1109,
+          "fp": 3995,
+          "fn": 403,
+          "tn": 26959,
+          "recall_all": 0.7334656084656085,
+          "recall_issued": 0.7334656084656085,
+          "precision": 0.21728056426332287,
+          "brier_issued": 0.03673714383713727,
+          "AP": 0.3500306201962336,
+          "delta": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "sensitivity": {
+          "issued": 32466,
+          "withheld_positive": 0,
+          "tp": 1109,
+          "fp": 3995,
+          "fn": 403,
+          "tn": 26959,
+          "recall_all": 0.7334656084656085,
+          "recall_issued": 0.7334656084656085,
+          "precision": 0.21728056426332287,
+          "brier_issued": 0.03673714383713727,
+          "AP": 0.3500306201962336,
+          "delta": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "checked_equal": {
+          "issued": 32466,
+          "withheld_positive": 0,
+          "tp": 1064,
+          "fp": 4737,
+          "fn": 448,
+          "tn": 26217,
+          "recall_all": 0.7037037037037037,
+          "recall_issued": 0.7037037037037037,
+          "precision": 0.18341665230132737,
+          "brier_issued": 0.03851455887800205,
+          "AP": 0.32767048228381246,
+          "delta": 0.0017774150408647882,
+          "interval": [
+            0.0005336365216449603,
+            0.0029915789150840918
+          ]
+        },
+        "warn_equal": {
+          "issued": 32466,
+          "withheld_positive": 0,
+          "tp": 1064,
+          "fp": 4671,
+          "fn": 448,
+          "tn": 26283,
+          "recall_all": 0.7037037037037037,
+          "recall_issued": 0.7037037037037037,
+          "precision": 0.1855274629468178,
+          "brier_issued": 0.03837646861521557,
+          "AP": 0.33213453123909703,
+          "delta": 0.0016393247780782992,
+          "interval": [
+            0.00044775562302689444,
+            0.0027949937170412913
+          ]
+        }
+      },
+      "quality": {
+        "offset_cases": 244,
+        "future": 0,
+        "reordered": 0,
+        "min_lead_seconds": 2160.0,
+        "fallback_changed": 0,
+        "blocked": 244,
+        "repeat": 0,
+        "warnings": 1756,
+        "edge": 965,
+        "contrast": 807
+      }
+    },
+    "year_2025": {
+      "n": 8635,
+      "positives": 313,
+      "regions": 240,
+      "positive_outside": 0,
+      "flagged": 131,
+      "inconsistent": 205,
+      "mean_weight": 0.0,
+      "stats": {
+        "SHARP_cal": {
+          "issued": 8635,
+          "withheld_positive": 0,
+          "tp": 179,
+          "fp": 1126,
+          "fn": 134,
+          "tn": 7196,
+          "recall_all": 0.5718849840255591,
+          "recall_issued": 0.5718849840255591,
+          "precision": 0.1371647509578544,
+          "brier_issued": 0.03640255290690893,
+          "AP": 0.1323082324670435,
+          "delta": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "AIA_cal": {
+          "issued": 8635,
+          "withheld_positive": 0,
+          "tp": 107,
+          "fp": 2885,
+          "fn": 206,
+          "tn": 5437,
+          "recall_all": 0.34185303514376997,
+          "recall_issued": 0.34185303514376997,
+          "precision": 0.035762032085561495,
+          "brier_issued": 0.035733870288712985,
+          "AP": 0.03577057508588368,
+          "delta": -0.0006686826181959528,
+          "interval": [
+            -0.006280994893527657,
+            0.00508848662590351
+          ]
+        },
+        "Fusion_cal": {
+          "issued": 8635,
+          "withheld_positive": 0,
+          "tp": 127,
+          "fp": 847,
+          "fn": 186,
+          "tn": 7475,
+          "recall_all": 0.4057507987220447,
+          "recall_issued": 0.4057507987220447,
+          "precision": 0.13039014373716631,
+          "brier_issued": 0.03971967189166349,
+          "AP": 0.12139973664269804,
+          "delta": 0.003317118984754552,
+          "interval": [
+            0.0009239660722912106,
+            0.006173407560996084
+          ]
+        },
+        "fixed": {
+          "issued": 8635,
+          "withheld_positive": 0,
+          "tp": 179,
+          "fp": 1126,
+          "fn": 134,
+          "tn": 7196,
+          "recall_all": 0.5718849840255591,
+          "recall_issued": 0.5718849840255591,
+          "precision": 0.1371647509578544,
+          "brier_issued": 0.03640255290690893,
+          "AP": 0.1323082324670435,
+          "delta": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "adaptive": {
+          "issued": 8635,
+          "withheld_positive": 0,
+          "tp": 179,
+          "fp": 1126,
+          "fn": 134,
+          "tn": 7196,
+          "recall_all": 0.5718849840255591,
+          "recall_issued": 0.5718849840255591,
+          "precision": 0.1371647509578544,
+          "brier_issued": 0.03640255290690893,
+          "AP": 0.1323082324670435,
+          "delta": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "strict": {
+          "issued": 8635,
+          "withheld_positive": 0,
+          "tp": 179,
+          "fp": 1126,
+          "fn": 134,
+          "tn": 7196,
+          "recall_all": 0.5718849840255591,
+          "recall_issued": 0.5718849840255591,
+          "precision": 0.1371647509578544,
+          "brier_issued": 0.03640255290690893,
+          "AP": 0.1323082324670435,
+          "delta": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "sensitivity": {
+          "issued": 8635,
+          "withheld_positive": 0,
+          "tp": 179,
+          "fp": 1126,
+          "fn": 134,
+          "tn": 7196,
+          "recall_all": 0.5718849840255591,
+          "recall_issued": 0.5718849840255591,
+          "precision": 0.1371647509578544,
+          "brier_issued": 0.03640255290690893,
+          "AP": 0.1323082324670435,
+          "delta": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "checked_equal": {
+          "issued": 8635,
+          "withheld_positive": 0,
+          "tp": 127,
+          "fp": 847,
+          "fn": 186,
+          "tn": 7475,
+          "recall_all": 0.4057507987220447,
+          "recall_issued": 0.4057507987220447,
+          "precision": 0.13039014373716631,
+          "brier_issued": 0.03971967189166349,
+          "AP": 0.12139973664269804,
+          "delta": 0.003317118984754552,
+          "interval": [
+            0.0009239660722912106,
+            0.006173407560996084
+          ]
+        },
+        "warn_equal": {
+          "issued": 8635,
+          "withheld_positive": 0,
+          "tp": 139,
+          "fp": 982,
+          "fn": 174,
+          "tn": 7340,
+          "recall_all": 0.4440894568690096,
+          "recall_issued": 0.4440894568690096,
+          "precision": 0.1239964317573595,
+          "brier_issued": 0.03916649277046592,
+          "AP": 0.11653518897384035,
+          "delta": 0.0027639398635569907,
+          "interval": [
+            0.0006504648335775549,
+            0.005296711426870503
+          ]
+        }
+      },
+      "quality": {
+        "offset_cases": 0,
+        "future": 0,
+        "reordered": 0,
+        "min_lead_seconds": 5761.0,
+        "fallback_changed": 0,
+        "blocked": 0,
+        "repeat": 0,
+        "warnings": 2766,
+        "edge": 2740,
+        "contrast": 29
+      }
+    },
+    "supplementary_2026": {
+      "n": 11808,
+      "positives": 544,
+      "regions": 128,
+      "positive_outside": 15,
+      "flagged": 350,
+      "inconsistent": 80,
+      "mean_weight": 0.0,
+      "stats": {
+        "SHARP_cal": {
+          "issued": 11808,
+          "withheld_positive": 0,
+          "tp": 206,
+          "fp": 688,
+          "fn": 338,
+          "tn": 10576,
+          "recall_all": 0.3786764705882353,
+          "recall_issued": 0.3786764705882353,
+          "precision": 0.23042505592841164,
+          "brier_issued": 0.03948000008777134,
+          "AP": 0.2652104917418178,
+          "delta": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "AIA_cal": {
+          "issued": 11808,
+          "withheld_positive": 0,
+          "tp": 136,
+          "fp": 2465,
+          "fn": 408,
+          "tn": 8799,
+          "recall_all": 0.25,
+          "recall_issued": 0.25,
+          "precision": 0.05228758169934641,
+          "brier_issued": 0.04513515801048154,
+          "AP": 0.051723502115766436,
+          "delta": 0.0056551579227101965,
+          "interval": [
+            -0.0004373859986820121,
+            0.01542098619987109
+          ]
+        },
+        "Fusion_cal": {
+          "issued": 11808,
+          "withheld_positive": 0,
+          "tp": 179,
+          "fp": 400,
+          "fn": 365,
+          "tn": 10864,
+          "recall_all": 0.3290441176470588,
+          "recall_issued": 0.3290441176470588,
+          "precision": 0.30915371329879104,
+          "brier_issued": 0.040466491002849894,
+          "AP": 0.24685145897067637,
+          "delta": 0.000986490915078553,
+          "interval": [
+            9.955841024079196e-05,
+            0.002104045239923036
+          ]
+        },
+        "fixed": {
+          "issued": 11808,
+          "withheld_positive": 0,
+          "tp": 206,
+          "fp": 688,
+          "fn": 338,
+          "tn": 10576,
+          "recall_all": 0.3786764705882353,
+          "recall_issued": 0.3786764705882353,
+          "precision": 0.23042505592841164,
+          "brier_issued": 0.03948000008777134,
+          "AP": 0.2652104917418178,
+          "delta": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "adaptive": {
+          "issued": 11808,
+          "withheld_positive": 0,
+          "tp": 206,
+          "fp": 688,
+          "fn": 338,
+          "tn": 10576,
+          "recall_all": 0.3786764705882353,
+          "recall_issued": 0.3786764705882353,
+          "precision": 0.23042505592841164,
+          "brier_issued": 0.03948000008777134,
+          "AP": 0.2652104917418178,
+          "delta": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "strict": {
+          "issued": 11808,
+          "withheld_positive": 0,
+          "tp": 206,
+          "fp": 688,
+          "fn": 338,
+          "tn": 10576,
+          "recall_all": 0.3786764705882353,
+          "recall_issued": 0.3786764705882353,
+          "precision": 0.23042505592841164,
+          "brier_issued": 0.03948000008777134,
+          "AP": 0.2652104917418178,
+          "delta": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "sensitivity": {
+          "issued": 11808,
+          "withheld_positive": 0,
+          "tp": 206,
+          "fp": 688,
+          "fn": 338,
+          "tn": 10576,
+          "recall_all": 0.3786764705882353,
+          "recall_issued": 0.3786764705882353,
+          "precision": 0.23042505592841164,
+          "brier_issued": 0.03948000008777134,
+          "AP": 0.2652104917418178,
+          "delta": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "checked_equal": {
+          "issued": 11808,
+          "withheld_positive": 0,
+          "tp": 179,
+          "fp": 400,
+          "fn": 365,
+          "tn": 10864,
+          "recall_all": 0.3290441176470588,
+          "recall_issued": 0.3290441176470588,
+          "precision": 0.30915371329879104,
+          "brier_issued": 0.040466491002849894,
+          "AP": 0.24685145897067637,
+          "delta": 0.000986490915078553,
+          "interval": [
+            9.955841024079196e-05,
+            0.002104045239923036
+          ]
+        },
+        "warn_equal": {
+          "issued": 11808,
+          "withheld_positive": 0,
+          "tp": 191,
+          "fp": 603,
+          "fn": 353,
+          "tn": 10661,
+          "recall_all": 0.35110294117647056,
+          "recall_issued": 0.35110294117647056,
+          "precision": 0.24055415617128464,
+          "brier_issued": 0.04008797148766686,
+          "AP": 0.2542645809896617,
+          "delta": 0.0006079713998955262,
+          "interval": [
+            -7.541945264008652e-05,
+            0.0014213642945349809
+          ]
+        }
+      },
+      "quality": {
+        "offset_cases": 0,
+        "future": 0,
+        "reordered": 0,
+        "min_lead_seconds": 5761.0,
+        "fallback_changed": 0,
+        "blocked": 0,
+        "repeat": 0,
+        "warnings": 2354,
+        "edge": 2329,
+        "contrast": 34
+      },
+      "stale": {
+        "tested": 10144,
+        "rejected": 10144
+      }
+    },
+    "early_2026": {
+      "n": 1836,
+      "positives": 90,
+      "regions": 48,
+      "positive_outside": 0,
+      "flagged": 23,
+      "inconsistent": 24,
+      "mean_weight": 0.0,
+      "stats": {
+        "SHARP_cal": {
+          "issued": 1836,
+          "withheld_positive": 0,
+          "tp": 55,
+          "fp": 138,
+          "fn": 35,
+          "tn": 1608,
+          "recall_all": 0.6111111111111112,
+          "recall_issued": 0.6111111111111112,
+          "precision": 0.2849740932642487,
+          "brier_issued": 0.042964643990301525,
+          "AP": 0.2945949884895556,
+          "delta": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "AIA_cal": {
+          "issued": 1836,
+          "withheld_positive": 0,
+          "tp": 55,
+          "fp": 677,
+          "fn": 35,
+          "tn": 1069,
+          "recall_all": 0.6111111111111112,
+          "recall_issued": 0.6111111111111112,
+          "precision": 0.07513661202185792,
+          "brier_issued": 0.04735955599784589,
+          "AP": 0.068692667924922,
+          "delta": 0.004394912007544363,
+          "interval": [
+            -0.009132695772368322,
+            0.02177593003316525
+          ]
+        },
+        "Fusion_cal": {
+          "issued": 1836,
+          "withheld_positive": 0,
+          "tp": 44,
+          "fp": 115,
+          "fn": 46,
+          "tn": 1631,
+          "recall_all": 0.4888888888888889,
+          "recall_issued": 0.4888888888888889,
+          "precision": 0.27672955974842767,
+          "brier_issued": 0.0470288662601814,
+          "AP": 0.27884602754672416,
+          "delta": 0.004064222269879871,
+          "interval": [
+            0.0004016500325141054,
+            0.00887509318578064
+          ]
+        },
+        "fixed": {
+          "issued": 1836,
+          "withheld_positive": 0,
+          "tp": 55,
+          "fp": 138,
+          "fn": 35,
+          "tn": 1608,
+          "recall_all": 0.6111111111111112,
+          "recall_issued": 0.6111111111111112,
+          "precision": 0.2849740932642487,
+          "brier_issued": 0.042964643990301525,
+          "AP": 0.2945949884895556,
+          "delta": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "adaptive": {
+          "issued": 1836,
+          "withheld_positive": 0,
+          "tp": 55,
+          "fp": 138,
+          "fn": 35,
+          "tn": 1608,
+          "recall_all": 0.6111111111111112,
+          "recall_issued": 0.6111111111111112,
+          "precision": 0.2849740932642487,
+          "brier_issued": 0.042964643990301525,
+          "AP": 0.2945949884895556,
+          "delta": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "strict": {
+          "issued": 1836,
+          "withheld_positive": 0,
+          "tp": 55,
+          "fp": 138,
+          "fn": 35,
+          "tn": 1608,
+          "recall_all": 0.6111111111111112,
+          "recall_issued": 0.6111111111111112,
+          "precision": 0.2849740932642487,
+          "brier_issued": 0.042964643990301525,
+          "AP": 0.2945949884895556,
+          "delta": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "sensitivity": {
+          "issued": 1836,
+          "withheld_positive": 0,
+          "tp": 55,
+          "fp": 138,
+          "fn": 35,
+          "tn": 1608,
+          "recall_all": 0.6111111111111112,
+          "recall_issued": 0.6111111111111112,
+          "precision": 0.2849740932642487,
+          "brier_issued": 0.042964643990301525,
+          "AP": 0.2945949884895556,
+          "delta": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "checked_equal": {
+          "issued": 1836,
+          "withheld_positive": 0,
+          "tp": 44,
+          "fp": 115,
+          "fn": 46,
+          "tn": 1631,
+          "recall_all": 0.4888888888888889,
+          "recall_issued": 0.4888888888888889,
+          "precision": 0.27672955974842767,
+          "brier_issued": 0.0470288662601814,
+          "AP": 0.27884602754672416,
+          "delta": 0.004064222269879871,
+          "interval": [
+            0.0004016500325141054,
+            0.00887509318578064
+          ]
+        },
+        "warn_equal": {
+          "issued": 1836,
+          "withheld_positive": 0,
+          "tp": 54,
+          "fp": 165,
+          "fn": 36,
+          "tn": 1581,
+          "recall_all": 0.6,
+          "recall_issued": 0.6,
+          "precision": 0.2465753424657534,
+          "brier_issued": 0.043920399373946414,
+          "AP": 0.2837602430666834,
+          "delta": 0.0009557553836448899,
+          "interval": [
+            -0.00022731848867489388,
+            0.0030927488745774567
+          ]
+        }
+      },
+      "quality": {
+        "offset_cases": 0,
+        "future": 0,
+        "reordered": 0,
+        "min_lead_seconds": 5761.0,
+        "fallback_changed": 0,
+        "blocked": 0,
+        "repeat": 0,
+        "warnings": 786,
+        "edge": 775,
+        "contrast": 11
+      }
+    },
+    "april_onward_2026": {
+      "n": 9972,
+      "positives": 454,
+      "regions": 83,
+      "positive_outside": 15,
+      "flagged": 327,
+      "inconsistent": 56,
+      "mean_weight": 0.0,
+      "stats": {
+        "SHARP_cal": {
+          "issued": 9972,
+          "withheld_positive": 0,
+          "tp": 151,
+          "fp": 550,
+          "fn": 303,
+          "tn": 8968,
+          "recall_all": 0.33259911894273125,
+          "recall_issued": 0.33259911894273125,
+          "precision": 0.21540656205420827,
+          "brier_issued": 0.03883842305156542,
+          "AP": 0.2857292598379128,
+          "delta": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "AIA_cal": {
+          "issued": 9972,
+          "withheld_positive": 0,
+          "tp": 81,
+          "fp": 1788,
+          "fn": 373,
+          "tn": 7730,
+          "recall_all": 0.17841409691629956,
+          "recall_issued": 0.17841409691629956,
+          "precision": 0.04333868378812199,
+          "brier_issued": 0.04472561181064189,
+          "AP": 0.04885141539661804,
+          "delta": 0.005887188759076469,
+          "interval": [
+            -0.0004407539797220251,
+            0.016975864953905247
+          ]
+        },
+        "Fusion_cal": {
+          "issued": 9972,
+          "withheld_positive": 0,
+          "tp": 135,
+          "fp": 285,
+          "fn": 319,
+          "tn": 9233,
+          "recall_all": 0.2973568281938326,
+          "recall_issued": 0.2973568281938326,
+          "precision": 0.32142857142857145,
+          "brier_issued": 0.03925825584716792,
+          "AP": 0.27231030367167924,
+          "delta": 0.0004198327956024983,
+          "interval": [
+            -0.00033962848387528584,
+            0.001291349328564123
+          ]
+        },
+        "fixed": {
+          "issued": 9972,
+          "withheld_positive": 0,
+          "tp": 151,
+          "fp": 550,
+          "fn": 303,
+          "tn": 8968,
+          "recall_all": 0.33259911894273125,
+          "recall_issued": 0.33259911894273125,
+          "precision": 0.21540656205420827,
+          "brier_issued": 0.03883842305156542,
+          "AP": 0.2857292598379128,
+          "delta": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "adaptive": {
+          "issued": 9972,
+          "withheld_positive": 0,
+          "tp": 151,
+          "fp": 550,
+          "fn": 303,
+          "tn": 8968,
+          "recall_all": 0.33259911894273125,
+          "recall_issued": 0.33259911894273125,
+          "precision": 0.21540656205420827,
+          "brier_issued": 0.03883842305156542,
+          "AP": 0.2857292598379128,
+          "delta": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "strict": {
+          "issued": 9972,
+          "withheld_positive": 0,
+          "tp": 151,
+          "fp": 550,
+          "fn": 303,
+          "tn": 8968,
+          "recall_all": 0.33259911894273125,
+          "recall_issued": 0.33259911894273125,
+          "precision": 0.21540656205420827,
+          "brier_issued": 0.03883842305156542,
+          "AP": 0.2857292598379128,
+          "delta": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "sensitivity": {
+          "issued": 9972,
+          "withheld_positive": 0,
+          "tp": 151,
+          "fp": 550,
+          "fn": 303,
+          "tn": 8968,
+          "recall_all": 0.33259911894273125,
+          "recall_issued": 0.33259911894273125,
+          "precision": 0.21540656205420827,
+          "brier_issued": 0.03883842305156542,
+          "AP": 0.2857292598379128,
+          "delta": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "checked_equal": {
+          "issued": 9972,
+          "withheld_positive": 0,
+          "tp": 135,
+          "fp": 285,
+          "fn": 319,
+          "tn": 9233,
+          "recall_all": 0.2973568281938326,
+          "recall_issued": 0.2973568281938326,
+          "precision": 0.32142857142857145,
+          "brier_issued": 0.03925825584716792,
+          "AP": 0.27231030367167924,
+          "delta": 0.0004198327956024983,
+          "interval": [
+            -0.00033962848387528584,
+            0.001291349328564123
+          ]
+        },
+        "warn_equal": {
+          "issued": 9972,
+          "withheld_positive": 0,
+          "tp": 137,
+          "fp": 438,
+          "fn": 317,
+          "tn": 9080,
+          "recall_all": 0.30176211453744495,
+          "recall_issued": 0.30176211453744495,
+          "precision": 0.2382608695652174,
+          "brier_issued": 0.039382362021239944,
+          "AP": 0.2548890640840223,
+          "delta": 0.0005439389696745242,
+          "interval": [
+            -0.00022554647545278207,
+            0.0014617992233618782
+          ]
+        }
+      },
+      "quality": {
+        "offset_cases": 0,
+        "future": 0,
+        "reordered": 0,
+        "min_lead_seconds": 5761.0,
+        "fallback_changed": 0,
+        "blocked": 0,
+        "repeat": 0,
+        "warnings": 1568,
+        "edge": 1554,
+        "contrast": 23
+      }
+    }
+  }
+}

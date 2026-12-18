@@ -1,0 +1,11 @@
+{
+  "original": true,
+  "wrong_hash": true,
+  "pixel_replay": true,
+  "invalid_channels": true,
+  "invalid_identity": true,
+  "nonfinite": true,
+  "flat_channel": true,
+  "out_of_range": true,
+  "stale_channel": true
+}
